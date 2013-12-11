@@ -1,1 +1,2 @@
-Welcome to the rakedocument wiki!
+Rake document
+==============
