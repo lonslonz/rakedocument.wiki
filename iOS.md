@@ -24,18 +24,18 @@ download : [rake-0.4.1.zip](https://github.com/lonslonz/mixpanel-iphone/archive/
   
         - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
         {
-            self.window = [[[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]] autorelease];
+            self.window = [ [ [UIWindow alloc] initWithFrame:[ [UIScreen mainScreen] bounds]] autorelease];
             self.mixpanel = [Mixpanel sharedInstanceWithToken:MIXPANEL_TOKEN andUseDevServer:MIXPANLE_USE_DEVSERVER];   // initialize
          
          
-            self.viewController = [[[ViewController alloc] initWithNibName:@"ViewController" bundle:nil] autorelease];
+            self.viewController = [ [ [ViewController alloc] initWithNibName:@"ViewController" bundle:nil] autorelease];
             self.window.rootViewController = self.viewController;
             [self.window makeKeyAndVisible];
-         
-         
-            [[UIApplication sharedApplication] registerForRemoteNotificationTypes:(UIRemoteNotificationTypeBadge | UIRemoteNotificationTypeSound | UIRemoteNotificationTypeAlert)];
-        
-        return YES;
+            
+            
+            [ [UIApplication sharedApplication] registerForRemoteNotificationTypes:(UIRemoteNotificationTypeBadge | UIRemoteNotificationTypeSound | UIRemoteNotificationTypeAlert)];
+            
+            return YES;
         }
 
 * define 구문에서 token과 MIXPANLE_USE_DEVSERVER 를 셋팅해야 한다.    
