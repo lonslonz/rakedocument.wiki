@@ -64,4 +64,5 @@ download : [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-androi
 
 # 예제
 
+* mixpanel 예제이므로 init 하는 부분이 약간 바뀐 것을 감안해야 한다. 
 [간단한 예제](https://github.com/lonslonz/mixpanel-android/blob/master/demo/Hello%20Mixpanel/src/com/mixpanel/android/hellomixpanel/HelloMixpanel.java)
