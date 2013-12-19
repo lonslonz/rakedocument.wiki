@@ -2,7 +2,7 @@
 
 download : [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
 
-# 설정
+# 설치
 * 프로젝트에 다운받은 jar 파일을 link 한다. 
 * http 가능하도록 AndroidManifest.xml에 인터넷 권한을 추가한다.  
     
