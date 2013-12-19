@@ -1,4 +1,3 @@
-
 # Download
 
 download : [rake-0.4.1.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
@@ -20,8 +19,8 @@ download : [rake-0.4.1.zip](https://github.com/lonslonz/mixpanel-iphone/archive/
 ### 최초 초기화 하기 
 * application launch가 끝난 이후 초기화를 수행한다.
 
-#define MIXPANEL_TOKEN @"9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e" // 서비스에 할당 된 토큰을 사용한다.
-#define MIXPANLE_USE_DEVSERVER true     // 테스트용 개발서버를 사용하기 위해선 true로 세팅한다. 배포시에는 반드시 false로 세팅한다.
+        #define MIXPANEL_TOKEN @"YOUR TOKEN" // 서비스에 할당 된 토큰을 사용한다.
+        #define MIXPANLE_USE_DEVSERVER true     // 테스트용 개발서버를 사용하기 위해선 true로 세팅한다. 배포시에는 반드시 false로 세팅한다.
   
         - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
         {
@@ -39,40 +38,30 @@ download : [rake-0.4.1.zip](https://github.com/lonslonz/mixpanel-iphone/archive/
         return YES;
         }
 
-        @Override
-	public void onCreate(Bundle savedInstanceState) {
-            final static String token = "9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e";    // 서비스별로 할당 된 토큰을 사용한다.
-            final static Boolean useDevServer = true;   //  테스트용 개발 서버를 사용할 경우 true로 설정한다. 실 배포시에는 반드시 false로 설정.
-        
-            MixpanelAPI mixpanel;
-            MixpanelAPI.setDebug(true);  // debug 메시지를 출력함. default : false, 개발 기간에만 사용
-            mixpanel = MixpanelAPI.getInstance(this, token, useDevServer);  // mixpanel 인스턴스를 만든다.
-        }
-* **useDevServer를 개발서버에서는 true로 쓰다가 실서버에서는 false로 바꿔줘야 한다.** 
+* define 구문에서 token과 MIXPANLE_USE_DEVSERVER 를 셋팅해야 한다.    
+* **개발 서버를 사용하기 위해선 MIXPANLE_USE_DEVSERVERf를 true로 세팅한다. 실 환경에서는 반드시 false로 변경해야 한다.**
 
 ### 페이지 전환이나 button 클릭 시에 로그를 쌓기 
 * 로그를 쌓는 것은 `track()`함수를 호출하면 된다. 
-* 예를 들어, 페이지 전환이라면 `onStart()` 정도의 event에서 track 함수를 호출하면 된다. 버튼 클릭에 로그를 쌓고 싶다면 `onClick()` event에서 `track()`함수를 호출한다. 
 * 아래와 같이 간단히 호출하면 자동으로 정보를 수집해서 로그를 쌓는다. 
 
-        @Override
-        public void onStart() 
-            super.onStart();
-            mixpanel.track("firstPage",null);
+        - (IBAction)trackEvent:(id)sender
+        {
+            Mixpanel *mixpanel = [Mixpanel sharedInstance];
+            [mixpanel track:@"YOUR EVENT NAME"];
         }
 
-        public void onClick(View v) {
-            mixpanel.track("myButtonClicked",null);
-        }
-* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 json 형태로 구성된다. 
+* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 NSDictionary 타입이다. 
 
-        JSONObject jsonObj = new JSONObject();
-         
-        jsonObj.put("userId", "junghyun");
-        jsonObj.put("purchaseId", "a01jdksa904812df");
-        jsonObj.put("price", 300000);
-        
-        mixpanel.track("[yourEventName]", jsonObj);
+        - (IBAction)trackEvent:(id)sender
+        {
+            Mixpanel *mixpanel = [Mixpanel sharedInstance];
+            [mixpanel track:@"purchase" properties:[NSDictionary dictionaryWithObjectsAndKeys:
+                                                         @"junghyun", @"userId",
+                                                         @"a01jdksa904812df", @"purchaseId",
+                                                         @"30000", @"price",
+                                                         nil]];
+        }
 
 ### 쌓인 로그를 서버에 보내기
 * 로그를 쌓는 것과 로그를 서버에 보내는 것은 다르다. `track()`은 로그를 앱에 쌓고, `flush()`는 쌓은 로그를 서버에 보낸다.
@@ -80,13 +69,13 @@ download : [rake-0.4.1.zip](https://github.com/lonslonz/mixpanel-iphone/archive/
 * 디폴트로는 1분에 한번 쌓인 로그를 전송한다.
 * 보통은 activity의 `onDestroy()`에서 `flush()`를 호출한다.
 
-        @Override
-        public void onDestroy() {
-            mixpanel.flush();
-            super.onDestroy();
-        } 
+        - (IBAction)flushPressed:(id)sender {
+            statusText.text = [NSString stringWithFormat:@"flush button pressed"];
+            Mixpanel *mixpanel = [Mixpanel sharedInstance];
+            [mixpanel flush];
+        }
 
 # 예제
 
 * mixpanel 예제이므로 init 하는 부분이 약간 바뀐 것을 감안해야 한다. 
-[간단한 예제](https://github.com/lonslonz/mixpanel-android/blob/master/demo/Hello%20Mixpanel/src/com/mixpanel/android/hellomixpanel/HelloMixpanel.java)
+[간단한 예제](https://github.com/mixpanel/mixpanel-iphone)
