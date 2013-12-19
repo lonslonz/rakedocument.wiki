@@ -41,6 +41,7 @@ skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/D
     * 로그인 id/password 발급은 **준비중**이다.
 * 실 환경 토큰 발급 사이트는 **준비중**이다.
     * 실 토큰은 1개만 발급할 수 있다.
+    * 현재는 관리자에게 문의해야 한다. 
 
 # 쉽게 따라하기
 ### [Anroid](Android)
