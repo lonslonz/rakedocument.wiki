@@ -17,7 +17,7 @@ download : [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-androi
 
             @Override
             public void onCreate(Bundle savedInstanceState) {
-            final static String token = "9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e";    // 서비스별로 할당 된 토큰을 사용한다.
+            final static String token = "YOUR_TOKEN";    // 서비스별로 할당 된 토큰을 사용한다.
             final static Boolean useDevServer = true;   //  테스트용 개발 서버를 사용할 경우 true로 설정한다. 실 배포시에는 반드시 false로 설정.
         
             MixpanelAPI mixpanel;
