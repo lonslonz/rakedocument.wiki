@@ -1,0 +1,25 @@
+# 대상 
+
+web, mobile web에 적용된다.
+
+# 코드넣기
+
+### 모든 페이지에 한블럭 넣기
+
+* 아래 스크립트를 html 하단쪽 </head>와 <body> 사이에 추가한다.
+* 이 스크립트를 모든 페이지에 넣는 것으로 각 페이지의 정보가 페이지 로드시에 자동으로 수집, 전달된다. 
+
+        <!-- start Mixpanel --><script type="text/javascript">
+        var api_host = "http://1.234.62.198:7100/log";
+        var token = "YOUR_TOKEN";
+        (function(e,b){if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;a.src=api_host+'/resources/js/rake-skp.test.js';f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);</script><!-- end Mixpanel --><!-- start Mixpanel --><script type="text/javascript">
+
+### `track()`을 사용하여 특정 이벤트에 로그 남기기 
+
+* 추가적으로 버튼 클릭, 배너 클릭 등 어떤 이벤트에 로그를 남기고자 하는 경우에 아래와 같이 track을 호출한다.
+* 데이터는 json 형식으로 남길 수 있다. 
+
+        mixpanel.track(
+            'Clicked Ad',
+            { 'Banner name': 'first banner' }
+        );
