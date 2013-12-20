@@ -7,10 +7,6 @@
 
 ![rake](http://www.fiskars.eu/var/fiskars_emea/storage/images/media/images/gardening-yardcare/lawn-care/rakes/135514-quikfit-gather-rake-alt2/2628434-1-eng-EU/135514-quikfit-gather-rake-alt2.jpg)
 
-# 참고
-
-skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/DIT/Rake+documentation)에서 더 상세한 내용을 참고할 수 있다. 
-
 # 개발 환경과 실 환경
 
 * Rake는 실 환경과 더불어 개발환경도 제공한다.
@@ -51,7 +47,31 @@ skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/D
 ### [iOS](iOS)
 ### [Javascript (web, mobile web)](javascript)
 
+# Log tailer : 수집한 로그의 tail 보기
+
+* Log tailer란 서버가 수집한 로그의 마지막 일부분을 보여주는 서비스
+* 클라이언트에서 로그를 flush 한후 log tailer를 통해 확인하면 서버 전송 여부를 확인할 수 있다.
+* 항상 마지막 20 ~ 40개의 로그만을 표시하며 지난 로그는 표시되지 않는다. 서버가 restart되면 refresh 된다. 
+* 개발환경에서만 제공된다.
+* 개발서버인 [http://1.234.62.198:7100/log/] 에 접속하면 확인할 수 있다.
+* 실서버에서는 보안 문제로 오픈되지 않는다. 
+
+# 참고
+
+skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/DIT/Rake+documentation)에서 더 상세한 내용을 참고할 수 있다. 
+
 # 만든 사람
 
 * [Jongmin Lee](https://github.com/lonslonz), SK Planet - server s/w engineer  
 * [Junghyun Kim](https://github.com/izlley), SK Planet - client s/w engineer
+
+# License
+
+* Rake 클라이언트 라이브러리는 Mixpanel과 JSnappy(rake0.3 에 사용된 압축 라이브러리) 라이브러리를 사용하고 있습니다.
+* Mixpanel 과 JSnappy는 Apache v2 라이센스를 따르고 있습니다.
+* 라이센스에 따라 이를 사용하는 앱에서는 라이브러리 사용 여부를 표시해야 합니다. (라이센스 전문 또는 링크)
+  * Apache V2 라이센스 전문 : http://www.apache.org/licenses/LICENSE-2.0.html
+  * 각 라이브러리의 라이센스 전문 링크(Apache V2)
+  * JSnappy : http://code.google.com/p/jsnappy/source/browse/trunk/LICENCE.txt
+  * Mixpanel iphone : https://github.com/mixpanel/mixpanel-iphone/blob/master/LICENSE
+  * Mixpanel android : https://github.com/mixpanel/mixpanel-android/blob/master/LICENSE
