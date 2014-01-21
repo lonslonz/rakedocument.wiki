@@ -19,13 +19,13 @@ download :
 
             @Override
             public void onCreate(Bundle savedInstanceState) {
-            final static String token = "YOUR_TOKEN";    // 서비스별로 할당 된 토큰을 사용한다.
-            final static Boolean useDevServer = true;   //  테스트용 개발 서버를 사용할 경우 true로 설정한다. 실 배포시에는 반드시 false로 설정.
+                final static String token = "YOUR_TOKEN";    // 서비스별로 할당 된 토큰을 사용한다.
+                final static Boolean useDevServer = true;   //  테스트용 개발 서버를 사용할 경우 true로 설정한다. 실 배포시에는 반드시 false로 설정.
         
-            MixpanelAPI mixpanel;
-            MixpanelAPI.setDebug(true);  // debug 메시지를 출력함. default : false, 개발 기간에만 사용
-            mixpanel = MixpanelAPI.getInstance(this, token, useDevServer);  // mixpanel 인스턴스를 만든다.
-        }
+                MixpanelAPI mixpanel;
+                MixpanelAPI.setDebug(true);  // debug 메시지를 출력함. default : false, 개발 기간에만 사용
+                mixpanel = MixpanelAPI.getInstance(this, token, useDevServer);  // mixpanel 인스턴스를 만든다.
+            }
 * **useDevServer를 개발서버에서는 true로 쓰다가 실서버에서는 false로 바꿔줘야 한다.** 
 
 ### 페이지 전환이나 button 클릭 시에 로그를 쌓기 
