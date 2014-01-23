@@ -1,6 +1,6 @@
 # Download
 
-download : [rake-0.4.1.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
+download : [rake_ios_latest.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
 
 # 설치
 * 다운받은 압축 파일을 푼다. 
