@@ -7,6 +7,16 @@
 
 ![rake](http://www.fiskars.eu/var/fiskars_emea/storage/images/media/images/gardening-yardcare/lawn-care/rakes/135514-quikfit-gather-rake-alt2/2628434-1-eng-EU/135514-quikfit-gather-rake-alt2.jpg)
 
+# Download
+
+### iOS
+* [rake_ios_latest.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
+
+### android
+
+* [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar) (latest)
+* [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
+
 # 개발 환경과 실 환경
 
 * Rake는 실 환경과 더불어 개발환경도 제공한다.
