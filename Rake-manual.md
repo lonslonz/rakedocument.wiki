@@ -70,6 +70,7 @@
 # 참고
 
 skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/DIT/Rake+documentation)에서 더 상세한 내용을 참고할 수 있다. 
+최근 내용이 모두 반영된 문서는 본 문서이며, 계속 최신으로 유지될 예정임
 
 # 만든 사람
 
