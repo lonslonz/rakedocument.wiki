@@ -7,7 +7,7 @@
 
 ![rake](http://www.fiskars.eu/var/fiskars_emea/storage/images/media/images/gardening-yardcare/lawn-care/rakes/135514-quikfit-gather-rake-alt2/2628434-1-eng-EU/135514-quikfit-gather-rake-alt2.jpg)
 
-# Download <a name="download"></a>
+# <a name="download"> Download </a>
 
 ### iOS
 * [rake_ios_latest.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
@@ -85,3 +85,5 @@ skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/D
   * JSnappy : http://code.google.com/p/jsnappy/source/browse/trunk/LICENCE.txt
   * Mixpanel iphone : https://github.com/mixpanel/mixpanel-iphone/blob/master/LICENSE
   * Mixpanel android : https://github.com/mixpanel/mixpanel-android/blob/master/LICENSE
+
+[test](#download)
