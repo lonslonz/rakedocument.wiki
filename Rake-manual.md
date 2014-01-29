@@ -87,5 +87,3 @@ skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/D
   * JSnappy : http://code.google.com/p/jsnappy/source/browse/trunk/LICENCE.txt
   * Mixpanel iphone : https://github.com/mixpanel/mixpanel-iphone/blob/master/LICENSE
   * Mixpanel android : https://github.com/mixpanel/mixpanel-android/blob/master/LICENSE
-
-[test](#download)
