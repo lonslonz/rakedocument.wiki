@@ -1,6 +1,6 @@
 # Download
 
-download : [rake_ios_latest.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
+[download 페이지](Rake manual#wiki-download)
 
 # 설치
 * 다운받은 압축 파일을 푼다. 
