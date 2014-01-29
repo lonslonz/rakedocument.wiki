@@ -7,7 +7,7 @@
 
 ![rake](http://www.fiskars.eu/var/fiskars_emea/storage/images/media/images/gardening-yardcare/lawn-care/rakes/135514-quikfit-gather-rake-alt2/2628434-1-eng-EU/135514-quikfit-gather-rake-alt2.jpg)
 
-# Download
+# Download <a name="download"></a>
 
 ### iOS
 * [rake_ios_latest.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
