@@ -10,6 +10,7 @@ web, mobile web에 적용된다.
   * 페이지의 아래쪽에 넣어도 좋다. 다른 javascript 코드와 같은 방식으로 넣어주면 된다.
 
 * 이 스크립트를 모든 페이지에 넣는 것으로 각 페이지의 정보가 페이지 로드시에 자동으로 수집, 전달된다. 
+* YOUR_TOKEN 부근에 발급한 토큰을 넣어주면 된다. 
 
         <!-- start Mixpanel --><script type="text/javascript">
         var api_host = "http://dev.rake.skplanet.com:8000/log";
