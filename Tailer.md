@@ -14,18 +14,13 @@
 
 # Api
 
+### /log/tailer 
+
 * tailer는 기본적으로 최근 10분간의 데이터를 보여준다. 
 * 추가 옵션을 주어 데이터의 범위와 조건을 정할 수 있다.
 
-### /log/tailer 
-
-##### Description 
-
-option을 url의 파라미터로 넘기면 된다.
-url 파라미터는 key=value 형태로 되어 있다. 
-
 ##### Method : GET
-##### Options : 
+##### Parameters : 
 
 * token(필수) : 발급받은 토큰
 * deviceId(선택) : 기기의 id, deviceId에 해당하는 로그만 검색한다. 
@@ -36,7 +31,7 @@ url 파라미터는 key=value 형태로 되어 있다.
 * duration(선택) : end 부터 몇분전의 데이터를 가져올 것인지를 결정한다. duration이 20이면 end부터 20분전 로그부터 검색한다. begin이 있으면 무시된다. (default : 10)
 * limit(선택) : 결과 레코드 개수 (default : 1000)
 
-##### 예제
+##### Examples
 내 기기의 로그만 검색한다.
 
     http://dev.rake.skplanet.com:8000/log/tailer?token=YOUR_TOKEN&deviceId=YOUR_DEVICE_ID
