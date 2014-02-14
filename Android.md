@@ -40,7 +40,7 @@
         public void onClick(View v) {
             mixpanel.track("myButtonClicked",null);
         }
-* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 json 형태로 구성된다. 
+* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 json 형태로 구성된다. 현재 `track()` 함수의 첫번째 인자인 `eventName`은 아무런 작동을 하지 않으므로 공백을 넣어도 상관없다.
 
         JSONObject jsonObj = new JSONObject();
          
