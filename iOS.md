@@ -51,12 +51,12 @@
             [mixpanel track:@"YOUR EVENT NAME"];
         }
 
-* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 NSDictionary 타입이다. 
+* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 NSDictionary 타입이다. 현재 `track()` 함수의 첫번째 인자인 `eventName`은 아무런 작동을 하지 않으므로 공백을 넣어도 상관없다.
 
         - (IBAction)trackEvent:(id)sender
         {
             Mixpanel *mixpanel = [Mixpanel sharedInstance];
-            [mixpanel track:@"purchase" properties:[NSDictionary dictionaryWithObjectsAndKeys:
+            [mixpanel track:@"" properties:[NSDictionary dictionaryWithObjectsAndKeys:
                                                          @"junghyun", @"userId",
                                                          @"a01jdksa904812df", @"purchaseId",
                                                          @"30000", @"price",
