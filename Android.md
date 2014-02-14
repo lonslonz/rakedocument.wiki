@@ -48,7 +48,7 @@
         jsonObj.put("purchaseId", "a01jdksa904812df");
         jsonObj.put("price", 300000);
         
-        mixpanel.track("[yourEventName]", jsonObj);
+        mixpanel.track("", jsonObj);
 
 ### 쌓인 로그를 서버에 보내기
 * 로그를 쌓는 것과 로그를 서버에 보내는 것은 다르다. `track()`은 로그를 앱에 쌓고, `flush()`는 쌓은 로그를 서버에 보낸다.
