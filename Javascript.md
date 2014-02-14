@@ -23,6 +23,5 @@ web, mobile web에 적용된다.
 * 데이터는 json 형식으로 남길 수 있다. 
 
         mixpanel.track(
-            'Clicked Ad',
-            { 'Banner name': 'first banner' }
+            { 'currPage': 'This is rake page' }
         );
