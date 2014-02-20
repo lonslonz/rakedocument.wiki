@@ -15,6 +15,13 @@
   * CoreTelephony.framework
   * AdSupport.framework
 
+# ARC
+
+현재 이 라이브러리는 ARC를 사용하지 않는다. ARC를 사용하는 프로젝트와 함께 사용하기 위해 다음의 작업이 필요하다. 
+
+* 메뉴의 Project > Target > Build Phases
+* 각 add한 파일을 클릭하여 다음의 플래그를 삽입 : -fno-objc-arc.
+
 # 코드 넣기
 ### 최초 초기화 하기 
 * application launch가 끝난 이후 초기화를 수행한다.
