@@ -18,6 +18,13 @@
 * [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar) (latest)
 * [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
 
+# 전체 작업
+1. 관리자로부터 id/password를 발급받는다. 
+1. https://dev.rake.skplanet.com:8080/log/에 접속하여 로그인 한 후, 토큰을 발급받는다. (Token 발급 참고)
+1. "쉽게 코드 넣기"를 보고 iOS, android, web, mobile web에 코드를 추가한다. 
+1. 개발 중에 Tailer를 통해 로그가 잘 전달되는 지 확인한다. 
+1. 서비스를 사용자에게 배포하기 전에는, 관리자에게 요청하여 실 환경용 token을 받는다. 개발 token 대신 실 환경용 token을 사용한다. 
+
 # 개발 환경과 실 환경
 
 * Rake는 실 환경과 더불어 개발환경도 제공한다.
@@ -34,7 +41,7 @@
 
 ### 서버 정보
 * 개발 서버 : http://dev.rake.skplanet.com:8000/log/ 
-* 실 서버 : https://rake.skplanet.com:8443/log/
+* 실 서버 :
 
 # Token 발급하기
 ### Token이란?
@@ -53,7 +60,7 @@
     * 실 토큰은 1개만 발급할 수 있다.
     * 현재는 관리자에게 문의해야 한다. 
 
-# 쉽게 따라하기
+# 쉽게 코드 넣기
 ### [Anroid](Android)
 ### [iOS](iOS)
 ### [Javascript (web, mobile web)](javascript)
