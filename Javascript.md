@@ -20,9 +20,9 @@ web, mobile web에 적용된다.
 ### `track()`을 사용하여 특정 이벤트에 로그 남기기 
 
 * 추가적으로 버튼 클릭, 배너 클릭 등 어떤 이벤트에 로그를 남기고자 하는 경우에 아래와 같이 track을 호출한다.
-* 데이터는 json 형식으로 남길 수 있다. 현재 `track()` 함수의 첫번째 인자인 `eventName`은 아무런 작동을 하지 않으므로 공백을 넣어도 상관없다.
+* 데이터는 json 형식으로 남길 수 있다. 현재 `track()` 함수의 첫번째 인자인 `eventName`은 아무런 작동을 하지 않으므로 공백을 넣어도 상관없다. SKP 로그 포맷대로 로그를 남길 경우, 2번째 인자에 미리 정의된 key, value를 json 형태로 남겨야 한다. 
 
         mixpanel.track(
             '',
-            { 'currPage': 'This is rake page' }
+            { 'currentPage': 'My Page' }
         );
