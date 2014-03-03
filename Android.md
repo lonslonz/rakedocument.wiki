@@ -30,23 +30,28 @@
 * 로그를 쌓는 것은 `track()`함수를 호출하면 된다. 
 * 예를 들어, 페이지 전환이라면 `onStart()` 정도의 event에서 track 함수를 호출하면 된다. 버튼 클릭에 로그를 쌓고 싶다면 `onClick()` event에서 `track()`함수를 호출한다. 
 * 아래와 같이 간단히 호출하면 자동으로 정보를 수집해서 로그를 쌓는다. 
+* track() 함수의 첫번째 인자는 사용하지 않는다. SKP 내에서 로그 포맷이 정의되어 사용될 때는 json object에 미리 정의된 key로 값이 할당되어야 한다. 
 
         @Override
         public void onStart() 
             super.onStart();
-            mixpanel.track("firstPage",null);
+            JSONObject obj = new JSONObject();
+            obj.put("currentPage", "My Page");
+            mixpanel.track("",obj);
         }
 
         public void onClick(View v) {
-            mixpanel.track("myButtonClicked",null);
+            JSONObject obj = new JSONObject();
+            obj.put("action", "ClickButton");
+            mixpanel.track("",obj);
         }
-* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 json 형태로 구성된다. 현재 `track()` 함수의 첫번째 인자인 `eventName`은 아무런 작동을 하지 않으므로 공백을 넣어도 상관없다.
+* SKP 로그 포맷이 정의될 경우 포맷의 모든 key는 json object의 key, value로 정의되어 `track()`의 두번째 인자로 전달되어야 한다. 이경우 첫번째 인자는 사용되지 않으므로 empty string을 넣어주면 된다. 
 
         JSONObject jsonObj = new JSONObject();
          
         jsonObj.put("userId", "junghyun");
         jsonObj.put("purchaseId", "a01jdksa904812df");
-        jsonObj.put("price", 300000);
+        jsonObj.put("currentPage", "My Page");
         
         mixpanel.track("", jsonObj);
 
