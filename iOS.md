@@ -50,15 +50,8 @@
 
 ### 페이지 전환이나 button 클릭 시에 로그를 쌓기 
 * 로그를 쌓는 것은 `track()`함수를 호출하면 된다. 
-* 아래와 같이 간단히 호출하면 자동으로 정보를 수집해서 로그를 쌓는다. 
-
-        - (IBAction)trackEvent:(id)sender
-        {
-            Mixpanel *mixpanel = [Mixpanel sharedInstance];
-            [mixpanel track:@"YOUR EVENT NAME"];
-        }
-
-* 만약 추가 정보를 로그에 남기고 싶다면 `track()`에 인자를 주면 된다. 인자는 NSDictionary 타입이다. 현재 `track()` 함수의 첫번째 인자인 `eventName`은 아무런 작동을 하지 않으므로 공백을 넣어도 상관없다.
+* 아래와 같이 `track()`에 인자로 데이터를 넘기면 된다. 인자는 NSDictionary 타입이다. 
+* `track()` 함수의 첫번째 인자는 사용하지 않는다. SKP 내에서 로그 포맷이 정의되어 사용될 때는 NSDictionary에 미리 정의된 key, value로 데이터가 전달되어야 한다. 
 
         - (IBAction)trackEvent:(id)sender
         {
