@@ -30,7 +30,7 @@
 * 로그를 쌓는 것은 `track()`함수를 호출하면 된다. 
 * 예를 들어, 페이지 전환이라면 `onStart()` 정도의 event에서 track 함수를 호출하면 된다. 버튼 클릭에 로그를 쌓고 싶다면 `onClick()` event에서 `track()`함수를 호출한다. 
 * 아래와 같이 간단히 호출하면 자동으로 정보를 수집해서 로그를 쌓는다. 
-* track() 함수의 첫번째 인자는 사용하지 않는다. SKP 내에서 로그 포맷이 정의되어 사용될 때는 json object에 미리 정의된 key로 값이 할당되어야 한다. 
+* `track()` 함수의 첫번째 인자는 사용하지 않는다. SKP 내에서 로그 포맷이 정의되어 사용될 때는 json object에 미리 정의된 key로 값이 할당되어야 한다. 
 
         @Override
         public void onStart() 
