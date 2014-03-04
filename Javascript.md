@@ -12,10 +12,12 @@ web, mobile web에 적용된다.
 * 이 스크립트를 모든 페이지에 넣는 것으로 각 페이지의 정보가 페이지 로드시에 자동으로 수집, 전달된다. 
 * YOUR_TOKEN 부근에 발급한 토큰을 넣어주면 된다. 
 
-        <!-- start Mixpanel --><script type="text/javascript">
+<!-- start Mixpanel -->
+<script type="text/javascript">
         var api_host = "http://dev.rake.skplanet.com:8000/log";
         var token = "YOUR_TOKEN";
-        (function(e,b){if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;a.src=api_host+'/resources/js/rake-skp.test.js';f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);</script><!-- end Mixpanel -->
+        (function(e,b){if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;a.src=api_host+'/resources/js/rake-skp.test.js';f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);
+</script><!-- end Mixpanel -->
 
 ### `track()`을 사용하여 특정 이벤트에 로그 남기기 
 
@@ -26,3 +28,9 @@ web, mobile web에 적용된다.
             '',
             { 'currentPage': 'My Page' }
         );
+
+### track api
+
+* `mixpanel.track(eventName, dataJson)`
+  * event Name : 현재 사용되지 않음. ""으로 empty string을 넣어주면 된다. 삭제될 예정
+  * dataJson : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
