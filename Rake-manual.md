@@ -84,7 +84,7 @@ skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/D
 # 만든 사람
 
 * [Jongmin Lee](https://github.com/lonslonz), SK Planet - server s/w engineer  
-* [Junghyun Kim](https://github.com/izlley), SK Planet - client s/w engineer
+* [Junghyun Kim](https://github.com/dingulx2), SK Planet - client s/w engineer
 
 # License
 
