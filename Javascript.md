@@ -25,7 +25,6 @@ web, mobile web에 적용된다.
 * 데이터는 json 형식으로 남길 수 있다. SKP 로그 포맷대로 로그를 남길 경우, 인자에 미리 정의된 key, value를 json 형태로 남겨야 한다. 
 
         mixpanel.track(
-            '',
             { 'currentPage': 'My Page' }
         );
 
