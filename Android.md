@@ -30,22 +30,21 @@
 * 로그를 쌓는 것은 `track()`함수를 호출하면 된다. 
 * 예를 들어, 페이지 전환이라면 `onStart()` 정도의 event에서 track 함수를 호출하면 된다. 버튼 클릭에 로그를 쌓고 싶다면 `onClick()` event에서 `track()`함수를 호출한다. 
 * 아래와 같이 간단히 호출하면 자동으로 정보를 수집해서 로그를 쌓는다. 
-* `track()` 함수의 첫번째 인자는 사용하지 않는다. SKP 내에서 로그 포맷이 정의되어 사용될 때는 json object에 미리 정의된 key로 값이 할당되어야 한다. 
 
         @Override
         public void onStart() 
             super.onStart();
             JSONObject obj = new JSONObject();
             obj.put("currentPage", "My Page");
-            mixpanel.track("",obj);
+            mixpanel.track(obj);
         }
 
         public void onClick(View v) {
             JSONObject obj = new JSONObject();
             obj.put("action", "ClickButton");
-            mixpanel.track("",obj);
+            mixpanel.track(obj);
         }
-* SKP 로그 포맷이 정의될 경우 포맷의 모든 key는 json object의 key, value로 정의되어 `track()`의 두번째 인자로 전달되어야 한다. 이경우 첫번째 인자는 사용되지 않으므로 empty string을 넣어주면 된다. 
+* SKP 로그 포맷이 정의될 경우 포맷의 모든 key는 json object의 key, value로 정의되어 `track()`의 인자로 전달되어야 한다. 
 
         JSONObject jsonObj = new JSONObject();
          
@@ -53,7 +52,7 @@
         jsonObj.put("purchaseId", "a01jdksa904812df");
         jsonObj.put("currentPage", "My Page");
         
-        mixpanel.track("", jsonObj);
+        mixpanel.track(jsonObj);
 
 ### 쌓인 로그를 서버에 보내기
 * 로그를 쌓는 것과 로그를 서버에 보내는 것은 다르다. `track()`은 로그를 앱에 쌓고, `flush()`는 쌓은 로그를 서버에 보낸다.
@@ -73,6 +72,5 @@
 [간단한 예제](https://github.com/lonslonz/mixpanel-android/blob/master/demo/Hello%20Mixpanel/src/com/mixpanel/android/hellomixpanel/HelloMixpanel.java)
 
 # Api
-* `Mixpanel::track(eventName, dataJson)`
-  * event Name : 현재 사용되지 않음. ""으로 empty string을 넣어주면 된다. 삭제될 예정
+* `Mixpanel::track(dataJson)`
   * dataJson : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
