@@ -56,7 +56,7 @@
         - (IBAction)trackEvent:(id)sender
         {
             Mixpanel *mixpanel = [Mixpanel sharedInstance];
-            [mixpanel track: properties:[NSDictionary dictionaryWithObjectsAndKeys:
+            [mixpanel track:[NSDictionary dictionaryWithObjectsAndKeys:
                                                        @"junghyun", @"userId",
                                                        @"a01jdksa904812df", @"purchaseId",
                                                        @"30000", @"price",
