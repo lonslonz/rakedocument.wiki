@@ -73,6 +73,6 @@
 [간단한 예제](https://github.com/lonslonz/mixpanel-android/blob/master/demo/Hello%20Mixpanel/src/com/mixpanel/android/hellomixpanel/HelloMixpanel.java)
 
 # Api
-* `mixpanel.track(eventName, dataJson)`
+* `Mixpanel::track(eventName, dataJson)`
   * event Name : 현재 사용되지 않음. ""으로 empty string을 넣어주면 된다. 삭제될 예정
   * dataJson : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
