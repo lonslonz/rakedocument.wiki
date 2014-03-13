@@ -56,11 +56,11 @@
         - (IBAction)trackEvent:(id)sender
         {
             Mixpanel *mixpanel = [Mixpanel sharedInstance];
-            [mixpanel track:@"" properties:[NSDictionary dictionaryWithObjectsAndKeys:
-                                                         @"junghyun", @"userId",
-                                                         @"a01jdksa904812df", @"purchaseId",
-                                                         @"30000", @"price",
-                                                         nil]];
+            [mixpanel track: properties:[NSDictionary dictionaryWithObjectsAndKeys:
+                                                       @"junghyun", @"userId",
+                                                       @"a01jdksa904812df", @"purchaseId",
+                                                       @"30000", @"price",
+                                                       nil]];
         }
 
 ### 쌓인 로그를 서버에 보내기
