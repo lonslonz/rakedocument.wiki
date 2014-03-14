@@ -21,6 +21,7 @@ web, mobile web에 적용된다.
         </script><!-- end Mixpanel -->
 
         <script type="text/javascript">
+            // json 형태로 데이터를 입력한다. 
             mixpanel.track("",{ 'currentPage': 'My Page', 'sessionId' : 'aaaaaaaa' });
         </script>
 
