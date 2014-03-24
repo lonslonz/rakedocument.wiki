@@ -27,7 +27,7 @@
 
 * 토큰 검색
   * 로그인 (/user/login)
-  * 토큰 생성 (/token/show)
+  * 토큰 검색 (/token/show)
   * 로그아웃 (/user/logout)
 
 # Api
