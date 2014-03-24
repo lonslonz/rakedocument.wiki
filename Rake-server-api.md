@@ -51,22 +51,20 @@ Returns (json)
 * returnCode : 성공시 1, 실패시 -1
 * results : token 정보가 list로 리턴
 
+request 예제
+
+        http://dev.rake.skplanet.com:8000/log/token/show?userId=test
+
 return 예제
 
         {
             "returnCode": 1,
             "results": [
                 {
-                    "accessTokenId": 49,
+                    "accessTokenId": 52,
                     "userId": "test",
-                    "token": "9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e",
-                    "appender": "test"
-                },
-                {
-                    "accessTokenId": 71,
-                    "userId": "test",
-                    "token": "af17b34e175caf9c48962bf5351451946f159564",
-                    "appender": "test2"
+                    "token": "2edb7048ef261d9251cd72d777b0d640988cf",
+                    "appender": "mytoken"
                 }
             ]
         }
@@ -89,15 +87,24 @@ Returns (json)
 * returnCode : 성공시 1, 실패시 -1
 * results : token 정보 리턴
 
+request 예제 
+
+        http://dev.rake.skplanet.com:8000/log/token/create
+
+        {
+            "userId" : "test",
+            "appender" : "mytoken"
+        }
+
 return 예제
 
         {
             "returnCode": 1,
             "results": {
-                "accessTokenId": 86,
+                "accessTokenId": 52,
                 "userId": "test",
-                "token": "57e16bd9ac6072647e7c93d75358fd7f67bd6f",
-                "appender": "myApp4"
+                "token": "2edb7048ef261d9251cd72d777b0d640988cf",
+                "appender": "mytoken"
             }
         }
 
@@ -116,12 +123,21 @@ Params (json)
 Returns (json)
 * returnCode : 성공시 1, 실패시 -1
 
+request 예제
+
+        http://dev.rake.skplanet.com:8000/log/user/login
+
+        {
+            "userId" : "test",
+            "password" : "******"
+        }
+
 return 예제
 
         {
-            "returnCode" : 1,
-            "userId": "rakepower",
-            "time": "2014-03-24 18:12:23",
+            "returnCode": 1,
+            "userId": "test",
+            "time": "2014-03-24 18:35:17",
             "message": "login success."
         }
 
@@ -139,12 +155,20 @@ Params (json)
 Returns (json)
 * returnCode : 성공시 1, 실패시 -1
 
+request 예제
+
+        http://localhost:8000/log/user/logout
+
+        {
+            "userId" : "test"
+        }
+
 return 예제
 
         {
-            "returnCode" : 1,
-            "userId": "rakepower",
-            "time": "2014-03-24 18:14:30",
+            "returnCode": 1,
+            "userId": "test",
+            "time": "2014-03-24 18:36:21",
             "message": "logout success."
         }
 
@@ -162,6 +186,11 @@ Params (json)
 Returns (json)
 * status : "live" 일때 login 상태, "dead"일때 logout 상태
 * login : 사용자의 id를 리턴
+
+
+request 예제
+
+        http://dev.rake.skplanet.com:8000/log/user/status
 
 return 예제
 
