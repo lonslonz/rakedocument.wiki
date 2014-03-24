@@ -112,12 +112,62 @@ Params (json)
 
 Returns (json)
 * returnCode : 성공시 1, 실패시 -1
-* results : token 정보 리턴
 
 return 예제
 
         {
+            "returnCode" : 1,
             "userId": "rakepower",
             "time": "2014-03-24 18:12:23",
             "message": "login success."
+        }
+
+### /user/logout
+
+Description
+* 사용자 logout
+
+방식
+* Http POST
+
+Params (json)
+* userId
+
+Returns (json)
+* returnCode : 성공시 1, 실패시 -1
+
+return 예제
+
+        {
+            "returnCode" : 1,
+            "userId": "rakepower",
+            "time": "2014-03-24 18:14:30",
+            "message": "logout success."
+        }
+
+### /user/status
+
+Description
+* 사용자의 login, logout 상태 반환
+
+방식
+* Http GET
+
+Params (json)
+* userId
+
+Returns (json)
+* status : "live" 일때 login 상태, "dead"일때 logout 상태
+* login : 사용자의 id를 리턴
+
+return 예제
+
+        {
+        status: "dead"
+        login: null
+        }
+
+        {
+        status: "live"
+        login: "test"
         }
