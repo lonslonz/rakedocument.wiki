@@ -63,7 +63,7 @@ return 예제
                 {
                     "accessTokenId": 52,
                     "userId": "test",
-                    "token": "2edb7048ef261d9251cd72d777b0d640988cf",
+                    "token": "********",
                     "appender": "mytoken"
                 }
             ]
@@ -103,7 +103,7 @@ return 예제
             "results": {
                 "accessTokenId": 52,
                 "userId": "test",
-                "token": "2edb7048ef261d9251cd72d777b0d640988cf",
+                "token": "********",
                 "appender": "mytoken"
             }
         }
