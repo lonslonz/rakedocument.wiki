@@ -163,11 +163,11 @@ Returns (json)
 return 예제
 
         {
-        status: "dead"
-        login: null
+            status: "dead"
+            login: null
         }
 
         {
-        status: "live"
-        login: "test"
+            status: "live"
+            login: "test"
         }
