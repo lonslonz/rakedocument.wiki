@@ -1,8 +1,7 @@
 # Rake란
 
 * Rake는 앱이나 웹으로부터 직접 로그를 수집하는 수집 시스템이다.
-* 앱이나 웹에 한 블럭의 코드를 넣는 것으로 쉽게 로그 수집이 가능하다.
-* iOS, android, web, mobile web의 로그 수집을 지원한다.
+* 앱이나 웹에 한 블럭의 코드를 넣는 것으로 쉽게 로그 수집이 가능하다., android, web, mobile web의 로그 수집을 지원한다.
 * 내부적으로 클라이언트는 오픈 소스인 [mixpanel](https://github.com/mixpanel)을 이용하여 일부 기능을 수정, 추가하였으며, 서버는 자체 개발되었다.
 
 ![rake](http://www.fiskars.eu/var/fiskars_emea/storage/images/media/images/gardening-yardcare/lawn-care/rakes/135514-quikfit-gather-rake-alt2/2628434-1-eng-EU/135514-quikfit-gather-rake-alt2.jpg)
@@ -80,6 +79,8 @@
 
 * 현재 token 생성, 검색하는 api를 제한적으로 제공하고 있다. 
 * [Server api](Rake server api)
+
+# 참고
 
 skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/DIT/Rake+documentation)에서 더 상세한 내용을 참고할 수 있다. 
 최근 내용이 모두 반영된 문서는 본 문서이며, 계속 최신으로 유지될 예정임
