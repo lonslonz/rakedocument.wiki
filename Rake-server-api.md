@@ -5,7 +5,7 @@
 
 # 환경 
 
-* 현재는 개발 서버에서만 제공됨 (개발 환경에서만 작동). 실환경은 준비중
+* 현재는 개발 서버에서만 제공된다.(개발용으로만 사용) 실환경은 준비 중이다. 
 * Api는 서버 주소의 뒤에 각 api url을 붙여서 호출
 
 * 개발 서버 주소
@@ -27,88 +27,97 @@
   * 토큰 생성 (/token/show)
   * 로그아웃 (/user/logout)
 
-Api
-/token/show
-Description
-사용자의 token 을 검색
-사용자가 login이 되어야 작동이 가능함.
-사용자의 login과 token/show는 한 session으로 처리되어야 함. 예를 들어 apache HttpClient 라이브러리를 사용한다면 session 모드로 request가 전달되어야 함
-login 후에는 반드시 logout 처리되어야 함
-login, logout은 호출하는 쪽과는 상관없이 rake로부터 정보를 얻어갈 때 필요한 사항임. (보안 이슈가 있음)
-방식
-Http GET
-Params
-userId
-Returns (json)
-returnCode : 성공시 1, 실패시 -1
-results : token 정보가 list로 리턴
-return 예제
-{
-    "returnCode": 1,
-    "results": [
-        {
-            "accessTokenId": 49,
-            "userId": "test",
-            "token": "9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e",
-            "appender": "test"
-        },
-        {
-            "accessTokenId": 71,
-            "userId": "test",
-            "token": "af17b34e175caf9c48962bf5351451946f159564",
-            "appender": "test2"
-        },
-        {
-            "accessTokenId": 73,
-            "userId": "test",
-            "token": "f22660fcdaf87dcd051bd2cfd18c1a8f69e157",
-            "appender": "tstore"
-        },
-        {
-            "accessTokenId": 76,
-            "userId": "test",
-            "token": "78b8aea18aa202fd284d8903d8685fb5e0e125",
-            "appender": "ddd"
-        },
-        {
-            "accessTokenId": 79,
-            "userId": "test",
-            "token": "3d55d8352d6619c578ef78d9f45653918fc517",
-            "appender": "fff"
-        },
-        {
-            "accessTokenId": 82,
-            "userId": "test",
-            "token": "7fc9d14bff889e8fbdc5465795cf127a4db463",
-            "appender": "myApp"
-        }
-    ]
-}
- /token/create
-Description
-사용자의 token을 create
-사용자 login이 필요하며, 작업 이후 logout이 필요
-token은 하나만 생성 가능하며, expire 되지 않음 (expire는 향후 upgrade)
-방식
-Http POST
-Params (json)
-userId : user id
-appender : 유저의 unique한 토큰 이름, 보통은 userId를 사용. 개발 서버일 경우 3개까지 가능하므로 이 경우에는 다른 이름을 부여해야 함. 
-Returns (json)
-returnCode : 성공시 1, 실패시 -1
-results : token 정보 리턴
-return 예제
-{
-    "returnCode": 1,
-    "results": {
-        "accessTokenId": 86,
-        "userId": "test",
-        "token": "57e16bd9ac6072647e7c93d75358fd7f67bd6f",
-        "appender": "myApp4"
-    }
-}
+# Api
 
- 
-/user/login
-/user/status
-/user/logout
+### /token/show
+
+Description
+* 사용자의 token 을 검색
+* 사용자가 login이 되어야 작동이 가능함.
+* 사용자의 login과 token/show는 한 session으로 처리되어야 함. 예를 들어 apache HttpClient 라이브러리를 사용한다면 session 모드로 request가 전달되어야 함
+* login 후에는 반드시 logout 처리되어야 함
+* login, logout은 호출하는 쪽과는 상관없이 rake로부터 정보를 얻어갈 때 필요한 사항임. (보안 이슈가 있음)
+
+방식
+* Http GET
+
+Params
+* userId
+
+Returns (json)
+* returnCode : 성공시 1, 실패시 -1
+* results : token 정보가 list로 리턴
+
+return 예제
+
+        {
+            "returnCode": 1,
+            "results": [
+                {
+                    "accessTokenId": 49,
+                    "userId": "test",
+                    "token": "9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e",
+                    "appender": "test"
+                },
+                {
+                    "accessTokenId": 71,
+                    "userId": "test",
+                    "token": "af17b34e175caf9c48962bf5351451946f159564",
+                    "appender": "test2"
+                }
+            ]
+        }
+
+### /token/create
+
+Description
+* 사용자의 token을 create
+* 사용자 login이 필요하며, 작업 이후 logout이 필요
+* token은 하나만 생성 가능하며, expire 되지 않음 (expire는 향후 upgrade)
+
+방식
+* Http POST
+
+Params (json)
+* userId : user id
+* appender : 유저의 unique한 토큰 이름, 보통은 userId를 사용. 개발 서버일 경우 3개까지 가능하므로 이 경우에는 다른 이름을 부여해야 함. 
+
+Returns (json)
+* returnCode : 성공시 1, 실패시 -1
+* results : token 정보 리턴
+
+return 예제
+
+        {
+            "returnCode": 1,
+            "results": {
+                "accessTokenId": 86,
+                "userId": "test",
+                "token": "57e16bd9ac6072647e7c93d75358fd7f67bd6f",
+                "appender": "myApp4"
+            }
+        }
+
+### /user/login
+
+Description
+* 사용자 login
+
+방식
+* Http POST
+
+Params (json)
+* userId
+* password
+
+Returns (json)
+* returnCode : 성공시 1, 실패시 -1
+* results : token 정보 리턴
+
+return 예제
+
+        {
+            "userId": "rakepower",
+            "time": "2014-03-24 18:12:23",
+            "message": "login success."
+        }
