@@ -37,7 +37,7 @@
 Description
 * 사용자의 token 을 검색
 * 사용자가 login이 되어야 작동이 가능함.
-* 사용자의 login과 token/show는 한 session으로 처리되어야 함. 예를 들어 apache HttpClient 라이브러리를 사용한다면 session 모드로 request가 전달되어야 함
+* 사용자의 login과 token/show는 한 session으로 처리되어야 함. 
 * login 후에는 반드시 logout 처리되어야 함
 * login, logout은 호출하는 쪽과는 상관없이 rake로부터 정보를 얻어갈 때 필요한 사항임. (보안 이슈가 있음)
 
