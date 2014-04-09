@@ -42,7 +42,8 @@
 ### 예제 다운로드
 
 * [AccessTokenApi.java](https://raw.githubusercontent.com/lonslonz/rakedocument/master/sample/api/AccessTokenApi.java)
-
+* [UserApi.java](https://github.com/lonslonz/rakedocument/blob/master/sample/api/UserApi.java)
+* [HttpSessionRequest.java] (https://github.com/lonslonz/rakedocument/blob/master/sample/api/HttpSessionRequest.java)
 
 ### 로그인  
 
