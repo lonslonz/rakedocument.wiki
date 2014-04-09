@@ -3,7 +3,7 @@
 * Rake 서버는 web ui 에서 가능한 기능의 일부를 api 형태로 제공한다.
 * 이미 user id를 발급한 사용자만 사용가능하다. 
 * SKP 내부 서버에 대해서만 제공된다. 
-* jsonp는 보안 이슈로 제공하지 않는다. 
+* jsonp는 보안 이슈로 제공하지 않는다.  
 
 # 환경 
 
@@ -29,6 +29,105 @@
   * 로그인 (/user/login)
   * 토큰 검색 (/token/show)
   * 로그아웃 (/user/logout)
+
+
+# 예제
+
+보안 이슈로 jsonp를 통한 api 호출은 제공하지 않는다. 따라서 만약 javascript 단에서 사용하려면 먼저 로컬 서버의 api를 호출한 후, 서블릿에서 Rake 서버의 api를 호출하는 식으로 작업되어야 한다.
+
+* 웹 ui(javascript) => 로컬 톰캣 서버의 api 호출 => 로컬 톰캣 서버의 서블릿에서 rake 서버의 api 호출
+
+웹 ui에서 로컬 톰캣 서버의 api를 호출한 후 서블릿에서 rake 서버의 api를 호출하는 예제는 다음과 같다. 이 예제는 자바로 구현되며 apache httpClient를 사용한다. 
+
+### 예제 다운로드
+
+* 
+
+
+### 로그인  
+
+본 예제에서는 user id, password, token을 저장하는 user 클래스를 만들었다. 이 클래스는 최종적으로 json 형태로 rake 서버에 전달되어야 한다. 여기는 클래스를 만들고 나중에 json으로 변환하는 방법을 사용하였다. 
+
+         User user = new User();
+         user.setUserId("test");
+         user.setPassword("test");
+
+UserApi 클래스의 login, logout 함수가 rake 서버에 login, logout을 수행한다. 
+
+         UserApi check = new UserApi(user);
+             check.status();
+             check.login();
+             check.status();
+             check.logout();
+             check.status();
+             userApi.close();
+
+UserApi 클래스는 실제 다음과 같이 구현해 볼 수 있다. 단순히 http request를 rake 서버에 날려 결과를 받는다. 각 http request는 한 session으로 연결되어야 한다. 아래 서버 주소는 rake의 서버 주소로 변경되어야 한다. 
+
+         private HttpSessionRequest hsr;
+         public void status() throws Exception {
+             String result = hsr.executeGet("http://localhost:8000/log/user/status?userId=test");
+             logger.info(result);
+         }
+    
+         public void login() throws Exception {
+             ObjectMapper mapper = new ObjectMapper();
+             String content = mapper.writeValueAsString(user);
+             String result = hsr.executePost("http://localhost:8000/log/user/login", content, "application/json");
+             logger.info(result);
+         }
+        public void logout() throws Exception {
+            ObjectMapper mapper = new ObjectMapper();
+            String content = mapper.writeValueAsString(user);
+            String result = hsr.executePost("http://localhost:8000/log/user/logout", content, "application/json");
+            logger.info(result);
+        }
+
+위의 HttpSessionRequest 클래스는 apache HttpClient를 활용하여 세션을 유지하면서 http 요청을 rake 서버에 날린다. 
+
+### 토큰 생성 및 검색
+
+토큰을 생성, 검색하는 것은 login과 동일한 순서, 방법으로 진행하되 로그인 후 토큰을 생성하는 api를 호출하면 된다. 
+본 예제에서는 다음과 같이 User, AccessToken 클래스를 만들었다. 나중에 이러한 클래스는 json으로 변환되어 서버에 전달되어야 한다. 
+
+            User user = new User();
+            user.setUserId("test");
+            user.setPassword("test");
+            
+token을 얻기 위해서는 user id와 appender를 지정해야 하는데, appender는 user id와 동일하게 주면 무난하다.
+
+            AccessToken at = new AccessToken();
+            at.setUserId(user.getUserId());
+            at.setAppender(user.getUserId());
+
+AccessTokenApi 클래스는 토큰을 생성하기위해 http request를 날리는 클래스이다. 
+다음과 같이 login, token create 혹은 token get, logout을 순차적으로 수행하여 생성 혹은 검색할 수 있다. 
+
+            AccessTokenApi tokenApi = new AccessTokenApi(at);
+            UserApi userApi = new UserApi(tokenApi.getHsr(), user);
+            
+            userApi.status();
+            userApi.login();
+            
+            tokenApi.create();
+            tokenApi.show("test");
+            
+            userApi.logout();
+            userApi.status();
+            tokenApi.close();
+
+AccessTokenApi의 생성, 검색 함수는 다음과 같이 json 형태로 데이터를 만들어 rake 서버에 http로 request한다. 
+
+        public void create() throws Exception {
+            ObjectMapper mapper = new ObjectMapper();
+            String content = mapper.writeValueAsString(token);
+            String result = hsr.executePost("http://localhost:8000/log/token/create", content, "application/json");
+            logger.info(result);
+        }
+        public void show(String userId) throws Exception {
+            String result = hsr.executeGet("http://localhost:8000/log/token/show?userId=" + userId);
+            logger.info(result);
+        }
 
 # Api
 
