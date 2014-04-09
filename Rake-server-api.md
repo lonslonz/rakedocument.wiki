@@ -37,7 +37,7 @@
 
 * 웹 ui(javascript) => 로컬 톰캣 서버의 api 호출 => 로컬 톰캣 서버의 서블릿에서 rake 서버의 api 호출
 
-웹 ui에서 로컬 톰캣 서버의 api를 호출한 후 서블릿에서 rake 서버의 api를 호출하는 예제는 다음과 같다. 이 예제는 자바로 구현되며 apache httpClient를 사용한다. 
+웹 ui에서 로컬 톰캣 서버의 api를 호출한 후 서블릿에서 rake 서버의 api를 호출하는 예제는 다음과 같다. 이 예제는 자바로 구현되며 apache HttpClient를 사용한다. 
 
 ### 예제 다운로드
 
