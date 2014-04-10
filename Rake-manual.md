@@ -10,11 +10,14 @@
 # Download 
 
 ### iOS
-* [rake_ios_latest.zip](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
 
+* [rake-0.5.0-client-1.6]
+                        
 ### android
 
-* [rake_android-latest](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar) (rake-0.5.0-client-0.1.2) 
+* [rake-0.5.0-client-0.3.2]
+
+* [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar) (rake-0.5.0-client-0.1.2) 
 * [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
 
 # 어떤 순서로 작업을 하면 되나?
