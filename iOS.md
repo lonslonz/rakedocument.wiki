@@ -81,17 +81,20 @@
 [간단한 예제](https://github.com/mixpanel/mixpanel-iphone)
 
 # API
-* `Mixpanel::track((NSDictionary *) properties)`
+* `Mixpanel::track:(NSDictionary *) properties`
   * properties : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
 
-* `Mixpanel::registerSuperProperties((NSDictionary *) properties)`
+* `Mixpanel::registerSuperProperties:(NSDictionary *) properties`
   * properties : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다.
 
-* `Mixpanel::registerSuperPropertiesOnce((NSDictionary *) properties)`
+* `Mixpanel::registerSuperPropertiesOnce:(NSDictionary *) properties`
   * properties : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다. 같은 키로 설정된 값이 이미 존재한다면, 새로 입력한 키는 무시되고 이전 값이 유지된다.
 
-* `Mixpanel::unregisterSuperProperties((NSString *) propertyName)`
+* `Mixpanel::unregisterSuperProperties:(NSString *) propertyName`
   * propertyName : propertyName에 해당하는 super property를 삭제 한다.
 
 * `Mixpanel::flush()`
   * 로그를 서버에 전송 한다.
+
+* `Mixpanel::setFlushInterval:(NSUInteger)interval`
+  * milli-seconds 단위로 flush 주기를 설정한다.
