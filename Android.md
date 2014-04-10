@@ -73,17 +73,17 @@
 [간단한 예제](https://github.com/lonslonz/mixpanel-android/blob/master/demo/Hello%20Mixpanel/src/com/mixpanel/android/hellomixpanel/HelloMixpanel.java)
 
 # API
-* `Mixpanel::track(JSONObject dataJson)`
-  * dataJson : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
+* `Mixpanel::track(JSONObject properties)`
+  * properties : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
 
-* `Mixpanel::registerSuperProperties(JSONObject dataJson)`
-  * dataJson : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다.
+* `Mixpanel::registerSuperProperties(JSONObject properties)`
+  * properties : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다.
 
-* `Mixpanel::registerSuperPropertiesOnce(JSONObject dataJson)`
-  * dataJson : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다. 같은 키로 설정된 값이 이미 존재한다면, 새로 입력한 키는 무시되고 이전 값이 유지된다.
+* `Mixpanel::registerSuperPropertiesOnce(JSONObject properties)`
+  * properties : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다. 같은 키로 설정된 값이 이미 존재한다면, 새로 입력한 키는 무시되고 이전 값이 유지된다.
 
-* `Mixpanel::unregisterSuperProperties(String keyName)`
-  * keyName : keyName에 해당하는 super property를 삭제 한다.
+* `Mixpanel::unregisterSuperProperties(String propertyName)`
+  * propertyName : propertyName에 해당하는 super property를 삭제 한다.
 
 * `Mixpanel::flush()`
   * 로그를 서버에 전송 한다.
