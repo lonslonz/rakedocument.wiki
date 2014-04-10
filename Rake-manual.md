@@ -11,11 +11,11 @@
 
 ### iOS
 
-* [rake-0.5.0-client-1.6]
+* 2014-04-10 [rake-0.5.0-client-1.6] 
                         
 ### android
 
-* [rake-0.5.0-client-0.3.2]
+* 2014-04-10 [rake-0.5.0-client-0.3.2]
 
 * [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar) (rake-0.5.0-client-0.1.2) 
 * [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
