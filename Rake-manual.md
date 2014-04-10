@@ -10,12 +10,12 @@
 # Download 
 > (4월 10일)최신 버전부터 track 함수 인자에서 event가 제외되고 dictionary(ios)/JSONObject(android)만 받도록 변경되었습니다.
 
-### iOS [사용법](https://github.com/lonslonz/rakedocument/wiki/iOS)
+### iOS ([사용법](https://github.com/lonslonz/rakedocument/wiki/iOS))
 
 * 2014-04-10 [rake-0.5.0-client-1.6] [download](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)
 
 
-### android [사용법](https://github.com/lonslonz/rakedocument/wiki/Android)
+### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
 * 2014-04-10 [rake-0.5.0-client-0.3.2] [download](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true)
 
