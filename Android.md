@@ -55,9 +55,9 @@
         mixpanel.track(jsonObj);
 
 ### 쌓인 로그를 서버에 보내기
-* 로그를 쌓는 것과 로그를 서버에 보내는 것은 다르다. `track()`은 로그를 앱에 쌓고, `flush()`는 쌓은 로그를 서버에 보낸다.
+* 로그를 쌓는 것과 로그를 서버에 보내는 것은 다르다. `track()`은 로그를 앱내부(SQLite)에 쌓고, `flush()`는 쌓은 로그를 서버에 보낸다.
 * 쌓은 로그는 압축해서 전송된다. 따라서 여러 개의 로그를 한번에 서버에 보내는 것이 바람직하다. 이때 `flush()`를 호출하면 된다. 
-* 디폴트로는 1분에 한번 쌓인 로그를 전송한다.
+* 디폴트로는 1분에 한번 쌓인 로그를 전송한다. (setFlushInterval() 함수를 통해 설정 가능하다.)
 * 보통은 activity의 `onDestroy()`에서 `flush()`를 호출한다.
 * flush() 함수는 반드시 코드에 포함되어야 하며, 보통은 앱 종료시 혹은 activity가 stop 될 때 들어갈 수 있으며, 만약 타겟팅 등 실시간 이슈여부에 따라서 track() 바로 뒤에 호출되는 경우도 있을 수 있다. 
 
@@ -87,3 +87,6 @@
 
 * `Mixpanel::flush()`
   * 로그를 서버에 전송 한다.
+
+* `Mixpanel::setFlushInterval(Context context, long milliseconds)`
+  * milli-seconds 단위로 flush 주기를 설정한다.
