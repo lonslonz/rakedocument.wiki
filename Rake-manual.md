@@ -8,16 +8,16 @@
 
 <a name="download"></a>
 # Download 
+> (4월 10일)최신 버전부터 track 함수 인자에서 event가 제외되고 dictionary(ios)/JSONObject(android)만 받도록 변경되었습니다.
 
 ### iOS
 
-* 2014-04-10 [rake-0.5.0-client-1.6] 
-> 최신 버전부터 track 함수 인자에서 event가 제외되고 dictionary만 받도록 변경되었습니다. 
-                        
+* 2014-04-10 [rake-0.5.0-client-1.6]
+
+
 ### android
 
 * 2014-04-10 [rake-0.5.0-client-0.3.2]
-> 최신 버전부터 track 함수 인자에서 event가 제외되고 json만 받도록 변경되었습니다. 
 
 * [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar) (rake-0.5.0-client-0.1.2) 
 * [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
