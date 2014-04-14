@@ -75,6 +75,18 @@
             [mixpanel flush];
         }
 
+### 반복되는 필드를 한번만 등록하기
+
+        JSONObject jsonObj = new JSONObject();
+        jsonObj.put("userId", "junghyun");
+        
+        mixpanel.registerSuperProperties(jsonObj); // 항상 모든 로그에 자동으로 추가된다. 
+
+        JSONObject jsonObj2 = new JSONObject();
+        jsonObj2.put("purchaseId", "a01jdksa904812df");
+        jsonObj2.put("currentPage", "My Page");
+        mixpanel.track(jsonObj2);  // track()함수 호출시 jsonObj1과 jsonObj2가 로그에 남는다. 
+
 # 예제
 
 * mixpanel 예제이므로 init 하는 부분이 약간 바뀐 것을 감안해야 한다. 
