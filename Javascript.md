@@ -2,6 +2,11 @@
 
 web, mobile web에 적용된다.
 
+# 최종 버전
+
+* 자바스크립트 버전을 반드시 아래 스크립트의 var rakeJSVersion=""; 부분에 기술해 주어야 함. 
+* 현재 최종버전 : 1.1
+
 # 코드넣기
 
 ### 모든 페이지에 한블럭 넣기
@@ -12,12 +17,13 @@ web, mobile web에 적용된다.
 * YOUR_TOKEN 부근에 발급한 토큰을 넣어주면 된다. 
 * 아래와 같이 스크립트를 넣으면 페이지 로드시에 한번 로그가 서버에 전달된다. 
 * SKP의 경우 `track` 함수에는 로그포맷에 정의된 키 항목들을 입력하면 된다. 
+* Rake javascript의 버전을 반드시 입력해 주어야 함. 
 
         <!-- start Mixpanel -->
         <script type="text/javascript">
         var isDev = true; // 개발 시 사용, 실 환경 배포시 false로 변경
         var token = "YOUR_TOKEN";   // 토큰 입력
-        var rakeJSVersion = "";              
+        var rakeJSVersion = "1.1";  // rake version을 반드시 입력
         (function(e,b){var versionConnector=rakeJSVersion==""?"":"-"; if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;if(isDev){a.src='http://dev.rake.skplanet.com:8000/log/resources/js/rake-skp.test'+versionConnector+rakeJSVersion+'.min.js';}else{a.src='https://rake.skplanet.com:8443/log/resources/js/rake-skp'+versionConnector+rakeJSVersion+'.min.js';};f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);
         mixpanel.track("",{ 'currentPage': 'My Page', 'sessionId' : 'aaaaaaaa' }); // 로그 정의에 맞게 입력
         </script><!-- end Mixpanel -->
