@@ -17,6 +17,8 @@
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
+* 2014-04-22 [rake-0.5.0-client-0.3.2-pick1](https://github.com/lonslonz/mixpanel-android/raw/pick1/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2-pick1.jar) (pick1용 - deviceId 수집 제외)
+
 * 2014-04-10 [rake-0.5.0-client-0.3.2](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true) (latest)
 
 * deprecated [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar)
