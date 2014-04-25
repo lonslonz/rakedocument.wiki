@@ -267,7 +267,6 @@ return 예제
 
         {
             "returnCode": 1,
-            "userId": "test",
             "time": "2014-03-24 18:36:21",
             "message": "logout success."
         }
@@ -281,7 +280,7 @@ Description
 * Http GET
 
 Params (json)
-* userId
+
 
 Returns (json)
 * status : "live" 일때 login 상태, "dead"일때 logout 상태
