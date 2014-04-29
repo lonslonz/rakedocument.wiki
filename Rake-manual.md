@@ -16,7 +16,7 @@
 ### iOS ([사용법](https://github.com/lonslonz/rakedocument/wiki/iOS))
 
 * 2014-04-29 [rake-0.5.0-client-1.7.0](https://github.com/dingulx2/rake-iphone/archive/rake-0.5.0-client-1.7.0.zip) (latest) (camelCase -> snake_case로 변경)
-* 2014-04-10 [rake-0.5.0-client-1.6](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip) 
+* ~~2014-04-10 [rake-0.5.0-client-1.6](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)~~
 
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
@@ -25,10 +25,10 @@
 
 * 2014-04-23 [rake-0.5.0-client-0.3.3-pick1](https://github.com/lonslonz/mixpanel-android/raw/pick1/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.3-pick1.jar) (pick1용 - deviceId 수집 제외, camelCase --> snake_case로 변경)
 
-* 2014-04-10 [rake-0.5.0-client-0.3.2](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true)
+* ~~2014-04-10 [rake-0.5.0-client-0.3.2](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true)~~
 
-* deprecated [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar)
-* deprecated [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
+* ~~deprecated [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar)~~
+* ~~deprecated [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)~~
 
 
 # 어떤 순서로 작업을 하면 되나?
