@@ -15,7 +15,7 @@
 
 ### iOS ([사용법](https://github.com/lonslonz/rakedocument/wiki/iOS))
 
-* 2014-04-29 [rake-0.5.0-client-1.7.0](https://github.com/dingulx2/rake-iphone/archive/v0.0.5.zip) (latest) (camelCase -> snake_case로 변경)
+* 2014-04-29 [rake-0.5.0-client-1.7.0](https://github.com/dingulx2/rake-iphone/archive/rake-0.5.0-client-1.7.0.zip) (latest) (camelCase -> snake_case로 변경)
 * 2014-04-10 [rake-0.5.0-client-1.6](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip) 
 
 
