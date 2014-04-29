@@ -11,6 +11,8 @@
 
 > (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 Mixpanel클래스가 Rake클래스로 변경되었습니다.
 
+> (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 자동 수집 필드들의 형식이 camelCase에서 snake_case로 변경되었습니다.
+
 > (4월 10일)최신 버전부터 track 함수 인자에서 event가 제외되고 dictionary(ios)/JSONObject(android)만 받도록 변경되었습니다.
 
 ### iOS ([사용법](https://github.com/lonslonz/rakedocument/wiki/iOS))
