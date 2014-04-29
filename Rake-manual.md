@@ -9,7 +9,7 @@
 <a name="download"></a>
 # Download 
 
-> (4월 29일)iOS client 1.7.0 버전부터 Mixpanel클래스가 Rake클래스로 변경되었습니다.
+> (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 Mixpanel클래스가 Rake클래스로 변경되었습니다.
 
 > (4월 10일)최신 버전부터 track 함수 인자에서 event가 제외되고 dictionary(ios)/JSONObject(android)만 받도록 변경되었습니다.
 
@@ -21,9 +21,11 @@
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
+* 2014-04-29 [rake-0.5.0-client-0.3.3](https://github.com/dingulx2/rake-android/raw/develop/release/rake-android-0.3.3.jar) (latest) (camelCase -> snake_case로 변경)
+
 * 2014-04-23 [rake-0.5.0-client-0.3.3-pick1](https://github.com/lonslonz/mixpanel-android/raw/pick1/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.3-pick1.jar) (pick1용 - deviceId 수집 제외, camelCase --> snake_case로 변경)
 
-* 2014-04-10 [rake-0.5.0-client-0.3.2](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true) (latest)
+* 2014-04-10 [rake-0.5.0-client-0.3.2](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true)
 
 * deprecated [rake-0.5.0-client-0.1.2](https://github.com/lonslonz/mixpanel-android/raw/5c2694275557664fd20e9b89418641cdad7f6116/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.2.jar)
 * deprecated [rake-0.4.1-client-0.1.0](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.4.1-client-0.1.0.jar)
