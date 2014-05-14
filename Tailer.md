@@ -30,6 +30,7 @@
 * end(선택) : 로그의 끝 시간(default : 현재)
 * duration(선택) : end 부터 몇분전의 데이터를 가져올 것인지를 결정한다. duration이 20이면 end부터 20분전 로그부터 검색한다. begin이 있으면 무시된다. (default : 10)
 * limit(선택) : 결과 레코드 개수 (default : 1000)
+* colsOrder : 화면에 표시되는 column의 순서를 정의. 여기에 기술된 column이 앞부분으로 이동함
 
 ##### Examples
 내 기기의 로그만 검색한다.
@@ -43,6 +44,10 @@
 30분전로그부터 현재까지 검색한다.
 
     http://dev.rake.skplanet.com:8000/log/tailer?token=YOUR_TOKEN&duration=30
+
+base_time, ip를 앞부분으로 옮기고 싶다. 
+
+    http://dev.rake.skplanet.com:8000/log/tailer?token=YOUR_TOKEN&duration=30&colsOrder=base_time,ip
 
 
 
