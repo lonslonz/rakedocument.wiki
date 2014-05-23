@@ -1,20 +1,5 @@
 # System architecture
 
-# Client 
-
-### architecture
-
-### 사용법
-
-라이브러리 download 후 링크하면 된다.
-
-### 로그 track
-
-### 로그 flush
-
-### Javascript 동작
-
-
 # Server
 
 ### architecture
@@ -32,5 +17,22 @@
 ### Rake Windows
 
 
+
+
+
+
+# Client 
+
+### architecture
+
+### 사용법
+
+라이브러리 download 후 링크하면 된다.
+
+### 로그 track
+
+### 로그 flush
+
+### Javascript 동작
 
 
