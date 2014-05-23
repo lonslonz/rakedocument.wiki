@@ -35,4 +35,6 @@
 
 ### Javascript 동작
 
+# Sentinel 이란
+
 
