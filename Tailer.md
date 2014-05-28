@@ -26,11 +26,12 @@
 * deviceId(선택) : 기기의 id, deviceId에 해당하는 로그만 검색한다. 
 * uniqueId(선택) : mdn, mbr, memberId 순으로 로그에 값이 있는 경우, 해당 로그만 검색한다. 
 * ip(선택) : ip가 같은 로그만 결과에 포함된다.
-* begin(선택) : 로그의 시작 시간(default : null)
-* end(선택) : 로그의 끝 시간(default : 현재)
+* begin(선택) : 로그의 시작 시간(default : null) (format : 2014-01-01 13:13:13)
+* end(선택) : 로그의 끝 시간(default : 현재) (format : 2014-01-01 14:13:13)
 * duration(선택) : end 부터 몇분전의 데이터를 가져올 것인지를 결정한다. duration이 20이면 end부터 20분전 로그부터 검색한다. begin이 있으면 무시된다. (default : 10)
 * limit(선택) : 결과 레코드 개수 (default : 1000)
-* colsOrder : 화면에 표시되는 column의 순서를 정의. 여기에 기술된 column이 앞부분으로 이동함
+* colsOrder(선택) : 화면에 표시되는 column의 순서를 정의. 여기에 기술된 column이 앞부분으로 이동함
+* grep(선택) : 한 레코드에 대해 만약 string이 포함되어 있으면 레코드를 표시, 그렇지 않으면 표시하지 않음. 한 레코드의 모든 문자열에 대해 적용됨 (eg.) grep=Chrome : 모든 Chorme 문자열이 들어간 레코드를 표시
 
 ##### Examples
 내 기기의 로그만 검색한다.
