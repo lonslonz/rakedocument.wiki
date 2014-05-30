@@ -50,6 +50,10 @@ base_time, ip를 앞부분으로 옮기고 싶다.
 
     http://dev.rake.skplanet.com:8000/log/tailer?token=YOUR_TOKEN&duration=30&colsOrder=base_time,ip
 
+특정 session id 만 filter하여 보고 싶다. 
+
+    http://dev.rake.skplanet.com:8000/log/tailer?token=YOUR_TOKEN&grep=YOUR_SESSION_ID
+
 
 
 
