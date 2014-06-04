@@ -50,7 +50,7 @@ web, mobile web에 적용된다.
         $('#test a').click(function(){
             setTimeout(function(){
                 window.location.href = "http://stackoverflow.com";
-            }, 300);
+            }, 500);
             mixpanel.track("",{
                 "current_page":"current page name",
                 "action_id":"click button ",
