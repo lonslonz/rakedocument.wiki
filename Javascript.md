@@ -44,10 +44,18 @@ web, mobile web에 적용된다.
 ### `track()`후에 페이지 리다이렉션을 해야할 때,
 
  * track() 후 페이지 리다이렉션이 바로 호출되면, 로그 전송을 마무리 짓기 전에 페이지가 바뀌기 때문에 로그 전송이 정상적으로 되지 않는다.
- * 이를 피하기 위해 아래와 같이 track() 의 인자로 페이지 리다이렉션을 콜백함수로 넣어주어야 한다.
+ * ---이를 피하기 위해 아래와 같이 track() 의 인자로 페이지 리다이렉션을 콜백함수로 넣어주어야 한다.---
+ * 이를 피하기 위해 track에 500ms 정도의 timeout을 건다.
 
-
-        mixpanel.track("",{'currentPage':'page_name'},function(){window.location.href = "/redirection/url";});
+        $('#test a').click(function(){
+            setTimeout(function(){
+                window.location.href = "http://stackoverflow.com";
+            }, 300);
+            mixpanel.track("",{
+                "current_page":"first page - test a -stackoverflow",
+                "action_id":"click button ",
+            });
+        });
 
 
 ### track api
