@@ -52,7 +52,7 @@ web, mobile web에 적용된다.
                 window.location.href = "http://stackoverflow.com";
             }, 300);
             mixpanel.track("",{
-                "current_page":"first page - test a -stackoverflow",
+                "current_page":"current page name",
                 "action_id":"click button ",
             });
         });
