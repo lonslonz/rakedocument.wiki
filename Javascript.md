@@ -5,14 +5,13 @@ web, mobile web에 적용된다.
 # 최종 버전
 
 * 자바스크립트 버전을 반드시 아래 스크립트의 var rakeJSVersion=""; 부분에 기술해 주어야 함. 
-* 현재 최종버전 : <B>1.1</B>
+* 현재 최종버전 : <B>1.2</B>
 
 # 코드넣기
 
 ### 모든 페이지에 한블럭 넣기
 
-* 아래 스크립트를 html 하단쪽 \<head\>와 \</head\> 사이에 추가한다.
-  * 페이지의 아래쪽에 넣어도 좋다. 다른 javascript 코드와 같은 방식으로 넣어주면 된다.
+* 페이지의 아래쪽에 아래 스크립트를 추가한다.
 * 이 스크립트를 모든 페이지에 넣는 것으로 각 페이지의 정보가 페이지 로드시에 자동으로 수집, 전달된다. 
 * YOUR_TOKEN 부근에 발급한 토큰을 넣어주면 된다. 
 * 아래와 같이 스크립트를 넣으면 페이지 로드시에 한번 로그가 서버에 전달된다. 
@@ -21,10 +20,10 @@ web, mobile web에 적용된다.
 
         <!-- start Mixpanel -->
         <script type="text/javascript">
-        var isDev = true; // 개발 시 사용, 실 환경 배포시 false로 변경
-        var token = "YOUR_TOKEN";   // 토큰 입력
-        var rakeJSVersion = "1.1";  // rake version을 반드시 입력
-        (function(e,b){var versionConnector=rakeJSVersion==""?"":"-"; if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;if(isDev){a.src='https://dev.rake.skplanet.com:8443/log/resources/js/rake-skp.test'+versionConnector+rakeJSVersion+'.min.js';}else{a.src='https://rake.skplanet.com:8443/log/resources/js/rake-skp'+versionConnector+rakeJSVersion+'.min.js';};f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);
+    var isDev = true; // 개발 시 사용, 실 환경 배포시 false로 변경
+    var token = "YOUR_TOKEN";   // 토큰 입력
+    var rakeJSVersion = "1.2";  // rake version을 반드시 입력
+    (function(e,b){var versionConnector=rakeJSVersion==""?"":"-"; if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;if(isDev){a.src='https://pg.rake.skplanet.com:8443/log/resources/js/rake-skp.test'+versionConnector+rakeJSVersion+'.min.js';}else{a.src='https://rake.skplanet.com:8443/log/resources/js/rake-skp'+versionConnector+rakeJSVersion+'.min.js';};f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);
         mixpanel.track("",{ 'currentPage': 'My Page', 'sessionId' : 'aaaaaaaa' }); // 로그 정의에 맞게 입력
         </script><!-- end Mixpanel -->
 
