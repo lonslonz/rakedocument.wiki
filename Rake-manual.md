@@ -23,9 +23,11 @@
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
-* 2014-04-29 [rake-0.5.0-client-0.3.3](https://github.com/dingulx2/rake-android/raw/master/release/rake-android-0.3.3.jar) (latest) (camelCase -> snake_case로 변경)
+* 2014-05-30 [rake-0.5.0-client-0.3.9](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.9.jar) (latest)
 
-* 2014-04-23 [rake-0.5.0-client-0.3.3-pick1](https://github.com/lonslonz/mixpanel-android/raw/pick1/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.3-pick1.jar) (pick1용 - deviceId 수집 제외, camelCase --> snake_case로 변경)
+* ~~2014-04-29 [rake-0.5.0-client-0.3.3](https://github.com/dingulx2/rake-android/raw/master/release/rake-android-0.3.3.jar) (camelCase -> snake_case로 변경)~~
+
+* ~~2014-04-23 [rake-0.5.0-client-0.3.3-pick1](https://github.com/lonslonz/mixpanel-android/raw/pick1/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.3-pick1.jar) (pick1용 - deviceId 수집 제외, camelCase --> snake_case로 변경)~~
 
 * ~~2014-04-10 [rake-0.5.0-client-0.3.2](https://github.com/lonslonz/mixpanel-android/blob/master/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.3.2.jar?raw=true)~~
 
