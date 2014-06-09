@@ -9,6 +9,8 @@
 <a name="download"></a>
 # Download 
 
+> (5월 30일)iOS client 1.7.5, android client 0.3.9 버전부터 sentinel shuttle 활용할 수 있도록 변경되었습니다.
+
 > (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 Mixpanel클래스가 Rake클래스로 변경되었습니다.
 
 > (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 자동 수집 필드들의 형식이 camelCase에서 snake_case로 변경되었습니다.
@@ -17,7 +19,9 @@
 
 ### iOS ([사용법](https://github.com/lonslonz/rakedocument/wiki/iOS))
 
-* 2014-04-29 [rake-0.5.0-client-1.7.0](https://github.com/dingulx2/rake-iphone/archive/rake-0.5.0-client-1.7.0.zip) (latest) (camelCase -> snake_case로 변경)
+* 2014-05-30 [rake-0.5.0-client-1.7.5](https://github.com/dingulx2/rake-iphone/archive/r0.5.0_c1.7.5.zip) (latest) 
+
+* ~~2014-04-29 [rake-0.5.0-client-1.7.0](https://github.com/dingulx2/rake-iphone/archive/rake-0.5.0-client-1.7.0.zip) (camelCase -> snake_case로 변경)~~
 * ~~2014-04-10 [rake-0.5.0-client-1.6](https://github.com/lonslonz/mixpanel-iphone/archive/master.zip)~~
 
 
