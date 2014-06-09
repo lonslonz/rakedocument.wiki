@@ -113,11 +113,11 @@ skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/D
 
 # License
 
-* Rake 클라이언트 라이브러리는 Mixpanel과 JSnappy(rake0.3 에 사용된 압축 라이브러리) 라이브러리를 사용하고 있습니다.
-* Mixpanel 과 JSnappy는 Apache v2 라이센스를 따르고 있습니다.
+* Mixpanel과 JSnappy는 Apache v2 라이센스를 따르고 있습니다.
 * 라이센스에 따라 이를 사용하는 앱에서는 라이브러리 사용 여부를 표시해야 합니다. (라이센스 전문 또는 링크)
   * Apache V2 라이센스 전문 : http://www.apache.org/licenses/LICENSE-2.0.html
   * 각 라이브러리의 라이센스 전문 링크(Apache V2)
   * JSnappy : http://code.google.com/p/jsnappy/source/browse/trunk/LICENCE.txt
   * Mixpanel iphone : https://github.com/mixpanel/mixpanel-iphone/blob/master/LICENSE
   * Mixpanel android : https://github.com/mixpanel/mixpanel-android/blob/master/LICENSE
+* ~~Rake 클라이언트 라이브러리는 Mixpanel과 JSnappy(rake0.3 에 사용된 압축 라이브러리) 라이브러리를 사용하고 있습니다.~~ (0.3.5부터 사용 안합니다.)
