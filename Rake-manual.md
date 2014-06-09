@@ -8,7 +8,6 @@
 
 <a name="download"></a>
 # Download 
-
 > (5월 30일)iOS client 1.7.5, android client 0.3.9 버전부터 sentinel shuttle 활용할 수 있도록 변경되었습니다.
 
 > (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 Mixpanel클래스가 Rake클래스로 변경되었습니다.
