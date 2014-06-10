@@ -8,6 +8,8 @@
 
 <a name="download"></a>
 # Download 
+> (6월 10일)android 0.3.10 버전부터 MDN 자동 수집 대상에서 제외했습니다. (CV추진팀 요구 사항)
+
 > (5월 30일)iOS client 1.7.5, android client 0.3.9 버전부터 sentinel shuttle 활용할 수 있도록 변경되었습니다.
 
 > (4월 29일)iOS client 1.7.0, android client 0.3.3 버전부터 Mixpanel클래스가 Rake클래스로 변경되었습니다.
@@ -26,7 +28,11 @@
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
-* 2014-05-30 [rake-0.5.0-client-0.3.9](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.9.jar) (latest)
+* 2014-06-10 [rake-0.5.0-client-0.3.10](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.10.jar) (latest) (mdn 자동수집 제외)
+
+* 2014-06-10 [rake-0.5.0-client-0.3.10-smartwallet](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.10-smartwallet.jar) 스마트월렛 용 (mdn, device_id 자동수집 제외)
+
+* ~~2014-05-30 [rake-0.5.0-client-0.3.9](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.9.jar)~~
 
 * ~~2014-04-29 [rake-0.5.0-client-0.3.3](https://github.com/dingulx2/rake-android/raw/master/release/rake-android-0.3.3.jar) (camelCase -> snake_case로 변경)~~
 
