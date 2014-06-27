@@ -61,7 +61,7 @@
 
 ### Token 발급
 * 개발 환경 토큰과 실환경 토큰 모두 다음의 url에서 발급 받을 수 있다. 
-    * http://web.rake.skplanet.com:8443/log/
+    * https://web.rake.skplanet.com:8443/log/
     * 개발환경을 playground(pg) 라고 부른다. 
 * 개발 토큰은 3개까지 제한되어 있다. 실 환경 토큰은 1개만 발급할 수 있다. 
 * 관리자에 의해 id/password가 발급된 경우에만 사용이 가능하다. 
