@@ -46,7 +46,7 @@
 
 # 어떤 순서로 작업을 하면 되나?
 1. 관리자로부터 id/password를 발급받는다.
-1. (https://web.rake.skplanet.com:8443/log/)에 접속하여 로그인 한 후, 토큰을 발급받는다. (Token 발급 참고)
+1. (https://web.rake.skplanet.com:8443/log/) 에 접속하여 로그인 한 후, 토큰을 발급받는다. (Token 발급 참고)
 1. "쉽게 코드 넣기"를 보고 iOS, android, web, mobile web에 코드를 추가한다. 
 1. 개발 중에 Tailer를 통해 로그가 잘 전달되는 지 확인한다. 
 1. 서비스를 사용자에게 배포하기 전에는, 실 환경용 token을 받는다. 개발 token 대신 실 환경용 token을 사용한다.
