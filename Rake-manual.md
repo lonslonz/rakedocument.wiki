@@ -46,7 +46,7 @@
 
 # 어떤 순서로 작업을 하면 되나?
 1. 관리자로부터 id/password를 발급받는다.
-1. (https://web.rake.skplanet.com:8443/log/) 에 접속하여 로그인 한 후, 토큰을 발급받는다. (Token 발급 참고)
+1. https://web.rake.skplanet.com:8443/log/ 에 접속하여 로그인 한 후, 토큰을 발급받는다. (Token 발급 참고)
 1. "쉽게 코드 넣기"를 보고 iOS, android, web, mobile web에 코드를 추가한다. 
 1. 개발 중에 Tailer를 통해 로그가 잘 전달되는 지 확인한다. 
 1. 서비스를 사용자에게 배포하기 전에는, 실 환경용 token을 받는다. 개발 token 대신 실 환경용 token을 사용한다.
@@ -61,7 +61,7 @@
 
 ### Token 발급
 * 개발 환경 토큰과 실환경 토큰 모두 다음의 url에서 발급 받을 수 있다. 
-    * (http://web.rake.skplanet.com:8443/log/)
+    * http://web.rake.skplanet.com:8443/log/
     * 개발환경을 playground(pg) 라고 부른다. 
 * 개발 토큰은 3개까지 제한되어 있다. 실 환경 토큰은 1개만 발급할 수 있다. 
 * 관리자에 의해 id/password가 발급된 경우에만 사용이 가능하다. 
@@ -94,7 +94,7 @@
 * 클라이언트에서 로그를 flush 한후 log tailer를 통해 확인하면 서버 전송 여부를 확인할 수 있다.
 * 항상 마지막 20 ~ 40개의 로그만을 표시하며 지난 로그는 표시되지 않는다. 서버가 restart되면 refresh 된다. 
 * 개발환경에서만 제공된다.
-* [https://web.rake.skplanet.com:8443/log/] 에 접속하면 확인할 수 있다.
+* https://web.rake.skplanet.com:8443/log/ 에 접속하면 확인할 수 있다.
 * 실서버에서는 보안 문제로 오픈되지 않는다. 
 * [Tailer 사용법 보기](Tailer)
 
