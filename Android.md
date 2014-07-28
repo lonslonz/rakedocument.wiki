@@ -20,9 +20,9 @@
                 final static String token = "YOUR_TOKEN";    // 서비스별로 할당 된 토큰을 사용한다.
                 final static Boolean useDevServer = true;   //  테스트용 개발 서버를 사용할 경우 true로 설정한다. 실 배포시에는 반드시 false로 설정.
         
-                MixpanelAPI mixpanel;
-                MixpanelAPI.setDebug(true);  // debug 메시지를 출력함. default : false, 개발 기간에만 사용
-                mixpanel = MixpanelAPI.getInstance(this, token, useDevServer);  // mixpanel 인스턴스를 만든다.
+                RakeAPI rake;
+                RakeAPI.setDebug(true);  // debug 메시지를 출력함. default : false, 개발 기간에만 사용
+                rake = RakeAPI.getInstance(this, token, useDevServer);  // mixpanel 인스턴스를 만든다.
             }
 * **useDevServer를 개발서버에서는 true로 쓰다가 실서버에서는 false로 바꿔줘야 한다.** 
 
@@ -36,13 +36,13 @@
             super.onStart();
             JSONObject obj = new JSONObject();
             obj.put("currentPage", "My Page");
-            mixpanel.track(obj);
+            rake.track(obj);
         }
 
         public void onClick(View v) {
             JSONObject obj = new JSONObject();
             obj.put("action", "ClickButton");
-            mixpanel.track(obj);
+            rake.track(obj);
         }
 * SKP 로그 포맷이 정의될 경우 포맷의 모든 key는 json object의 key, value로 정의되어 `track()`의 인자로 전달되어야 한다. 
 
@@ -52,7 +52,7 @@
         jsonObj.put("purchaseId", "a01jdksa904812df");
         jsonObj.put("currentPage", "My Page");
         
-        mixpanel.track(jsonObj);
+        rake.track(jsonObj);
 
 ### 쌓인 로그를 서버에 보내기
 * 로그를 쌓는 것과 로그를 서버에 보내는 것은 다르다. `track()`은 로그를 앱 내부(SQLite)에 쌓고, `flush()`는 쌓은 로그를 서버에 보낸다.
@@ -63,7 +63,7 @@
 
         @Override
         public void onDestroy() {
-            mixpanel.flush();
+            rake.flush();
             super.onDestroy();
         } 
 
@@ -72,12 +72,16 @@
         JSONObject jsonObj = new JSONObject();
         jsonObj.put("userId", "junghyun");
         
-        mixpanel.registerSuperProperties(jsonObj); // 항상 모든 로그에 자동으로 추가된다. 
+        rake.registerSuperProperties(jsonObj); // 항상 모든 로그에 자동으로 추가된다. 
 
         JSONObject jsonObj2 = new JSONObject();
         jsonObj2.put("purchaseId", "a01jdksa904812df");
         jsonObj2.put("currentPage", "My Page");
-        mixpanel.track(jsonObj2);  // track()함수 호출시 jsonObj1과 jsonObj2가 로그에 남는다. 
+        rake.track(jsonObj2);  // track()함수 호출시 jsonObj1과 jsonObj2가 로그에 남는다. 
+
+### Rake서버 주소 변경하기
+        RakeAPI rake = RakeAPI.getInstance(this, token, useDevServer);
+        rake.setRakeServer(getApplicationContext(), "https://RAKE_SERVER_URL:PORT/log");
 
 # 예제
 
@@ -85,20 +89,23 @@
 [간단한 예제](https://github.com/lonslonz/mixpanel-android/blob/master/demo/Hello%20Mixpanel/src/com/mixpanel/android/hellomixpanel/HelloMixpanel.java)
 
 # API
-* `Mixpanel::track(JSONObject properties)`
+* `RakeAPI::track(JSONObject properties)`
   * properties : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
 
-* `Mixpanel::registerSuperProperties(JSONObject properties)`
+* `RakeAPI::registerSuperProperties(JSONObject properties)`
   * properties : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다.
 
-* `Mixpanel::registerSuperPropertiesOnce(JSONObject properties)`
+* `RakeAPI::registerSuperPropertiesOnce(JSONObject properties)`
   * properties : 데이터를 json 형태로 입력한다. super properties 로 입력된 데이터는 모든 로그에 유지된다. 같은 키로 설정된 값이 이미 존재한다면, 새로 입력한 키는 무시되고 이전 값이 유지된다.
 
-* `Mixpanel::unregisterSuperProperties(String propertyName)`
+* `RakeAPI::unregisterSuperProperties(String propertyName)`
   * propertyName : propertyName에 해당하는 super property를 삭제 한다.
 
-* `Mixpanel::flush()`
+* `RakeAPI::flush()`
   * 로그를 서버에 전송 한다.
 
-* `Mixpanel::setFlushInterval(Context context, long milliseconds)`
+* `RakeAPI::setFlushInterval(Context context, long milliseconds)`
   * milli-seconds 단위로 flush 주기를 설정한다.
+
+* `RakeAPI::setRakeServer(Context context, String server)`
+  * rake 서버 주소를 설정한다. 
