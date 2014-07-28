@@ -81,6 +81,7 @@
 
 ### 자체 서버 사용을 위해 Rake서버 주소 변경하기
    * Rake 서버 기본 값은 https://rake.skplanet.com:8443/log(라이브), https://pg.rake.skplanet.com:8443/log(개발)
+
         RakeAPI rake = RakeAPI.getInstance(this, token, useDevServer);
         rake.setRakeServer(getApplicationContext(), "https://RAKE_SERVER_URL:PORT/log");
 
