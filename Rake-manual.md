@@ -28,7 +28,9 @@
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
-* 2014-07-28 [rake-0.5.0-client-0.3.11](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.11.jar) (latest) (rake server 지정 API (setRakeServer()))
+* 2014-08-29 [rake-0.5.0-client-0.3.12](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.12.jar) (latest) (multi-thread tested)
+
+* 2014-07-28 [rake-0.5.0-client-0.3.11](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.11.jar) (rake server 지정 API (setRakeServer()))
 
 * 2014-06-10 [rake-0.5.0-client-0.3.10](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.10.jar) (mdn 자동수집 제외)
 
