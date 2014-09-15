@@ -107,6 +107,11 @@
 * 현재 token 생성, 검색하는 api를 제한적으로 제공하고 있다. 
 * [Server api](Rake server api)
 
+# 로그 항목 이슈
+
+* Session ID
+* Device ID
+
 # 참고
 
 skplanet 개발자라면 [위키 페이지](http://wiki.skplanet.co.kr/display/DIT/Rake+documentation)에서 더 상세한 내용을 참고할 수 있다. 
