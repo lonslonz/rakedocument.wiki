@@ -8,6 +8,8 @@
 
 <a name="download"></a>
 # Download 
+> (9월 17일)android 0.3.13 버전에서 MDN 필드를 제거했습니다. (기존에는 빈 값이었음)
+
 > (6월 10일)android 0.3.10 버전부터 MDN 자동 수집 대상에서 제외했습니다. (CV추진팀 요구 사항)
 
 > (5월 30일)iOS client 1.7.5, android client 0.3.9 버전부터 sentinel shuttle 활용할 수 있도록 변경되었습니다.
