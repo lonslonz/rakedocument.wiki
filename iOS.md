@@ -82,10 +82,27 @@
     [self.mixpanel registerSuperProperties:@{@"memeberId": memberId}];    // memeberId를 super properties로 설정
     [self.mixpanel registerSuperProperties:@{@"sessionId": sessionId}];  // sessionID를 super properties로 설정
 
+# Sentinel과 함께 개발하기
+* Sentinel 적용은 json을 직접 입력하는 대신 Pojo 클래스를 통해 입력하는 것이다.
+* [Sentine](http://sentinel.skplanet.com:8080/) 홈페이지에서 iOS용 코드를 다운받아 프로젝트에 링크하여 사용한다.
+
+        - (IBAction)clickMakeLogWithSentinel:(id)sender {
+            RakeSampleSentinelShuttle *shuttle = [[RakeSampleSentinelShuttle alloc] init];
+            
+            [shuttle page_id:self.getMyPageId];
+            [shuttle action_id:@"onclick"];
+            [shuttle action_extra_value:@"3"];
+            
+            [self.rake track:[shuttle toNSDictionary]];
+            NSLog(@"%@", [shuttle toJSONString]);
+        }
+
+* 다른 코드는 동일하며 shuttle 객체에 먼저 데이터를 set 한 후 rake track 함수 호출시 NSDictionary 로 바꾸어 호출한다.
+
 # 예제
 
-* mixpanel 예제이므로 init 하는 부분이 약간 바뀐 것을 감안해야 한다. 
-[간단한 예제](https://github.com/mixpanel/mixpanel-iphone)
+* Rake 사용 예제 및 Sentinel 사용 예제
+  * [각각의 사용 예제](https://github.com/lonslonz/RakeSample-iOS/tree/master/RakeSample)를 볼 수 있다. 
 
 # API
 * `Mixpanel::track:(NSDictionary *) properties`
