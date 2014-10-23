@@ -85,6 +85,11 @@
         RakeAPI rake = RakeAPI.getInstance(this, token, useDevServer);
         rake.setRakeServer(getApplicationContext(), "https://RAKE_SERVER_URL:PORT/log");
 
+# Sentinel과 함께 사용하기
+
+* 본 내용 중 로그를 json으로 작성하는 부분에서 sentinel library가 사용된다.
+  * [Sentinel wiki](http://wiki.skplanet.co.kr/display/DIT/Sentinel-Shuttle)
+
 # 예제
 
 * mixpanel 예제이므로 init 하는 부분이 약간 바뀐 것을 감안해야 한다. 
