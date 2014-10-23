@@ -63,3 +63,8 @@ web, mobile web에 적용된다.
 * `mixpanel.track(eventName, dataJson)`
   * eventName : 현재 사용되지 않음. ""을 입력. 
   * dataJson : 데이터를 json 형태로 입력한다. SKP의 경우 로그 포맷에 정의된 key와 value를 넣어주면 된다. 
+
+# Sentinel과 함께 사용하기
+
+* 본 내용 중 로그를 json으로 작성하는 부분에서 sentinel library가 사용된다.
+  * [Sentinel wiki](http://wiki.skplanet.co.kr/display/DIT/Sentinel-Shuttle)
