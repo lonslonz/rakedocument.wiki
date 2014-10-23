@@ -102,7 +102,7 @@
 # 예제
 
 * Rake 사용 예제 및 Sentinel 사용 예제
-  * [각각의 사용 예제](https://github.com/lonslonz/RakeSample-iOS/tree/master/RakeSample)를 볼 수 있다. 
+  * [각각의 사용 예제](https://github.com/lonslonz/RakeSample-iOS)를 볼 수 있다. 
 
 # API
 * `Mixpanel::track:(NSDictionary *) properties`
