@@ -41,7 +41,6 @@
             	
             	String logToSend = 
             	HttpUtil.sendHttpPut(
-    	        		//"http://localhost:8000/log/trackJson",
     		        	"https://pg.rake.skplanet.com:8443/log/trackJson",
     			        content, 
             			2000, 
