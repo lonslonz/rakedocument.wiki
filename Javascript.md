@@ -5,7 +5,7 @@ web, mobile web에 적용된다.
 # 최종 버전
 
 * 자바스크립트 버전을 반드시 아래 스크립트의 var rakeJSVersion=""; 부분에 기술해 주어야 함. 
-* 현재 최종버전 : <B>1.2</B>
+* 현재 최종버전 : <B>1.3</B>
 
 # 코드넣기
 
@@ -22,22 +22,27 @@ web, mobile web에 적용된다.
         <script type="text/javascript">
         var isDev = true; // 개발 시 사용, 실 환경 배포시 false로 변경
         var token = "YOUR_TOKEN";   // 토큰 입력
-        var rakeJSVersion = "1.2";  // rake version을 반드시 입력
+        var rakeJSVersion = "1.3";  // rake version을 반드시 입력
         (function(e,b){var versionConnector=rakeJSVersion==""?"":"-"; if(!b.__SV){var a,f,i,g;window.mixpanel=b;a=e.createElement("script");a.type="text/javascript";a.async=!0;if(isDev){a.src='https://pg.rake.skplanet.com:8443/log/resources/js/rake-skp.test'+versionConnector+rakeJSVersion+'.min.js';}else{a.src='https://rake.skplanet.com:8443/log/resources/js/rake-skp'+versionConnector+rakeJSVersion+'.min.js';};f=e.getElementsByTagName("script")[0];f.parentNode.insertBefore(a,f);b._i=[];b.init=function(a,e,d){function f(b,h){var a=h.split(".");2==a.length&&(b=b[a[0]],h=a[1]);b[h]=function(){b.push([h].concat(Array.prototype.slice.call(arguments,0)))}}var c=b;"undefined"!==typeof d?c=b[d]=[]:d="mixpanel";c.people=c.people||[];c.toString=function(b){var a="mixpanel";"mixpanel"!==d&&(a+="."+d);b||(a+=" (stub)");return a};c.people.toString=function(){return c.toString(1)+".people (stub)"};i="disable track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config people.set people.set_once people.increment people.append people.track_charge people.clear_charges people.delete_user".split(" ");for(g=0;g<i.length;g++)f(c,i[g]);b._i.push([a,e,d])};b.__SV=1.2}})(document,window.mixpanel||[]);mixpanel.init(token);
-        mixpanel.track("",{ 'currentPage': 'My Page', 'sessionId' : 'aaaaaaaa' }); // 로그 정의에 맞게 입력
+
+        var shuttle = new ABCSentinelShuttle();
+        shuttle.setPage_id("page_id");
+        mixpanel.track("",shuttle.get()); // 로그 정의에 맞게 입력
         </script><!-- end Mixpanel -->
 
 ### `track()`을 사용하여 특정 이벤트에 로그 남기기 
 
 * 페이지 view 마다 하나의 로그를 보내는 것은 위의 코드로 충분하나 추가적으로 버튼 클릭시, 배너 클릭시 로그를 남기고자 할 수 있다. 
 * 이 때에는 해당 이벤트 발생시 아래와 같이 track을 호출한다.
-* 데이터는 json 형식으로 남길 수 있다. SKP 로그 포맷대로 로그를 남길 경우, 인자에 미리 정의된 key, value를 json 형태로 남겨야 한다. 2개의 인자가 있는데 첫번째 인자는 사용되지 않으므로 ""으로 넘기면 된다. 2번째 인자에 json을 넣으면 된다.
+* 데이터는 shuttle을 이용해서 남긴다.
 
+        var shuttle = new ABCSentinelShuttle();
+        shuttle.setPage_id("page_id");
+        shuttle.setAction_id("action_id");
         $("#buttonClick").click(function() {
             mixpanel.track(
                 "",
-                { 'currentPage': 'My Page',
-                  'action' : 'buttonClick' }
+                shuttle.get()
             );
          });
 
@@ -51,10 +56,7 @@ web, mobile web에 적용된다.
             setTimeout(function(){
                 window.location.href = "http://stackoverflow.com";
             }, 500);
-            mixpanel.track("",{
-                "current_page":"current page name",
-                "action_id":"click button ",
-            });
+            mixpanel.track("",shuttle.get());
         });
 
 
