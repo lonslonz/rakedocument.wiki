@@ -40,8 +40,8 @@
     	        System.out.println(content);
             	
             	String logToSend = 
-            	HttpUtil.sendHttpPut(
-    		        	"https://pg.rake.skplanet.com:8443/log/trackJson",
+                	HttpUtil.sendHttpPut(
+    		         	"https://pg.rake.skplanet.com:8443/log/trackJson",
     			        content, 
             			2000, 
     	        		2000);
