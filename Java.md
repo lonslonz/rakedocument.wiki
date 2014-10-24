@@ -31,7 +31,7 @@
             System.out.println("Success");
         }
 
-* sentinel shuttle 객체를 rake에서 받을 수 있는 json 포맷으로 바꾸어 http로 로그를 전송한다. 포맷 변경 및 로그 전송은 iOS, android, javascript의 경우 Shuttle 객체 내부에서 수행한다. 
+* sentinel shuttle 객체를 rake에서 받을 수 있는 json 포맷으로 바꾸어 http로 로그를 전송한다. 원래 포맷 변경 및 로그 전송은 iOS, android, javascript의 경우 Shuttle 객체 내부에서 수행한다. 
 
             private static void sendLogsToRake(RakeSampleSentinelShuttle shuttle) throws Exception{
             	ObjectMapper mapper = new ObjectMapper();
