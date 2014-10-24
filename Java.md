@@ -5,7 +5,7 @@
 * Sentinel과 Rake의 사용법을 간단히 확인할 수 있도록 한다. 
 
 # 코드 샘플
-* [다운로드 샘플]() 
+* [다운로드 샘플](https://github.com/lonslonz/RakeSample-Java) 
 * 다음의 코드와 같이 Shuttle 객체를 이용하여 로그 정의 대로 정의한다. 
 
         private static final String TOKEN = "9e9b36b3ec8bdce6de5d4b591b7fb6ff731d04e";
