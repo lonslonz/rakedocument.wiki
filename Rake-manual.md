@@ -8,6 +8,8 @@
 
 <a name="download"></a>
 # Download 
+> (11월 19일)android 0.3.14 버전에서 sentinel_meta 항목을 확장할 수 있도록 변경했습니다.
+
 > (9월 17일)android 0.3.13 버전에서 MDN 필드를 제거했습니다. (기존에는 빈 값이었음)
 
 > (6월 10일)android 0.3.10 버전부터 MDN 자동 수집 대상에서 제외했습니다. (CV추진팀 요구 사항)
