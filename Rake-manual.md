@@ -59,7 +59,10 @@
 
 
 # 어떤 순서로 작업을 하면 되나?
-1. Setinel을 사용한다면(현재는 기본 사용해야 함), 먼저 sentinel id/password를 발급받아 로그 정의를 해야하며, sentinel shuttle library를 발급받아 rake client와 함께 사용해야 한다. 자세한 내용은 [sentinel](http://sentinel.skplanet.com:8080) 담당자에게 문의.
+
+로그 입수 신청과 문의는 [DI service desk](http://jira.skplanet.com/secure/Dashboard.jspa?selectPageId=11748)에서 할 수 있다. 
+
+1. Setinel을 사용한다면(현재는 기본 사용해야 함), 먼저 sentinel id/password를 발급받아 로그 정의를 해야하며, sentinel shuttle library를 발급받아 rake client와 함께 사용해야 한다. 
 1. Rake 관리자로부터 id/password를 발급받는다.
 1. https://web.rake.skplanet.com:8443/log/ 에 접속하여 로그인 한 후, 토큰을 발급받는다. (Token 발급 참고)
 1. "쉽게 코드 넣기"를 보고 iOS, android, web, mobile web에 코드를 추가한다. 
