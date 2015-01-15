@@ -32,11 +32,11 @@
 
 ### android ([사용법](https://github.com/lonslonz/rakedocument/wiki/Android))
 
-* 2014-12-04 [rake-0.5.0-client-0.1.4](https://github.com/dingulx2/rake-android/raw/TSports/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.4.jar) TSports 전용 (예전코드)
+* 2014-11-19 [rake-0.5.0-client-0.3.14](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.14.jar) (latest) (stable)
 
-* 2014-11-19 [rake-0.5.0-client-0.3.14](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.14.jar) (latest)(testing) 
+* 2014-12-04 [rake-0.5.0-client-0.1.4](https://github.com/dingulx2/rake-android/raw/TSports/release/jar/MixpanelAPI17-3.3.0.1-rake-0.5.0-client-0.1.4.jar) _TSports 전용_ (예전코드)
 
-* 2014-09-17 [rake-0.5.0-client-0.3.13](https://github.com/dingulx2/rake-android/raw/r0.5.0_c0.3.13/release/jar/rake-android-0.3.13.jar) (mdn 필드 제거) (stable)
+* 2014-09-17 [rake-0.5.0-client-0.3.13](https://github.com/dingulx2/rake-android/raw/r0.5.0_c0.3.13/release/jar/rake-android-0.3.13.jar) (mdn 필드 제거)
 
 * 2014-08-29 [rake-0.5.0-client-0.3.12](https://github.com/dingulx2/rake-android/raw/release/release/jar/rake-android-0.3.12.jar) (multi-thread tested)
 
